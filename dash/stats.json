@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30T04:07:23.215Z",
- "installsTotal": 82076,
- "installsToday": 21,
+ "updated": "2026-11-30T08:34:47.189Z",
+ "installsTotal": 82090,
+ "installsToday": 35,
  "installsByDay": {
   "2026-08-18": 21041,
   "2026-08-19": 12278,
@@ -125,24 +125,24 @@
   "2026-11-27": 64,
   "2026-11-25": 63,
   "2026-11-03": 52,
+  "2026-11-30": 35,
   "2026-07-28": 33,
   "2026-07-27": 31,
   "2026-07-26": 29,
   "2026-07-25": 28,
-  "2026-11-30": 21,
   "2026-07-31": 19,
   "2026-07-29": 17,
   "2026-07-30": 9,
   "2026-07-23": 4
  },
  "activeNow": 19,
- "dau": 2830,
- "wau": 10839,
- "mau": 23554,
+ "dau": 2971,
+ "wau": 10765,
+ "mau": 23522,
  "byCountry": {
-  "IN": 35604,
-  "US": 27659,
-  "GB": 17019,
+  "IN": 35610,
+  "US": 27663,
+  "GB": 17023,
   "AU": 624,
   "CA": 421,
   "AE": 150,
@@ -217,9 +217,9 @@
   "VI": 1
  },
  "byRegion": {
-  "India": 75237,
+  "India": 75249,
   "USA-Canada": 3971,
-  "Gulf": 1109,
+  "Gulf": 1111,
   "UK-Europe": 882,
   "ANZ": 569,
   "SEA-East": 216,
@@ -227,30 +227,30 @@
   "Nepal": 1
  },
  "byPlatform": {
-  "android": 73091,
-  "ios": 8978,
+  "android": 73104,
+  "ios": 8979,
   "web": 7
  },
  "byVersion": {
-  "1.4.1": 35364,
-  "1.3.5": 30766,
-  "1.4.0": 15897,
+  "1.4.1": 35380,
+  "1.3.5": 30763,
+  "1.4.0": 15898,
   "1.3.3": 49
  },
  "byBand": {
-  "p330": 75229,
+  "p330": 75241,
   "n300": 1646,
   "n240": 943,
   "n360": 747,
-  "p180": 566,
+  "p180": 568,
   "p240": 545,
-  "n420": 433,
+  "n420": 432,
   "p60": 395,
   "p0": 287,
   "p600": 273,
   "p480": 239,
+  "n480": 201,
   "p120": 200,
-  "n480": 199,
   "p660": 189,
   "p780": 43,
   "p720": 37,
@@ -263,17 +263,17 @@
   "p360": 6,
   "p210": 5,
   "p270": 4,
-  "n600": 3,
   "p390": 3,
+  "n600": 2,
   "p840": 1,
   "p345": 1
  },
  "indiaShare": 92,
- "newDau": 108,
- "returningDau": 2722,
- "matureBase": 81968,
- "matureActive7": 10731,
- "matureActive7Pct": 13.1,
+ "newDau": 99,
+ "returningDau": 2872,
+ "matureBase": 81991,
+ "matureActive7": 10666,
+ "matureActive7Pct": 13,
  "regular": {
   "note": "descriptive, among phones that report `ad`; windows are calendar dates (thisWeek = D−7..D−1, lastWeek = D−14..D−8, D = the last calendar date that has ended in every time zone at this run) in each phone's own local calendar; a phone counts for a window only if it observed every day of it (unobserved ≠ zero); days after the phone's last pulse count as inactive and are reported as staleness — read pctRegularsOfPulsing when the base has aged (fullThisWeek keeps dead docs forever); regular = opened on ≥ 3 days of the window",
   "windows": {
@@ -288,76 +288,76 @@
    ]
   },
   "coverage": {
-   "docs": 26176,
+   "docs": 26198,
    "malformed": 0,
    "pctOfInstalls": 31.9,
-   "pctOfWau": 94,
-   "pctOfDau": 94.7,
-   "fullThisWeek": 25630,
-   "fullFourWeeks": 19025,
+   "pctOfWau": 94.1,
+   "pctOfDau": 95.3,
+   "fullThisWeek": 25638,
+   "fullFourWeeks": 18561,
    "staleness": {
-    "0": 4485,
-    "1-3": 3061,
-    "4-7": 4206,
-    "8-14": 3490,
-    "15+": 10934
+    "0": 4913,
+    "1-3": 2897,
+    "4-7": 4081,
+    "8-14": 3426,
+    "15+": 10881
    }
   },
   "thisWeekStatus": "ok",
   "thisWeekActiveDays": {
-   "0": 15611,
-   "1": 4695,
-   "2": 2316,
-   "3": 1185,
-   "4": 687,
+   "0": 15607,
+   "1": 4701,
+   "2": 2315,
+   "3": 1188,
+   "4": 690,
    "5": 383,
    "6": 350,
-   "7": 403
+   "7": 404
   },
   "fourWeeksStatus": "ok",
   "fourWeekActiveDays": {
-   "0": 6404,
-   "1": 2779,
-   "2-3": 3728,
-   "4-7": 3648,
-   "8-15": 2051,
-   "16+": 415
+   "0": 6394,
+   "1": 2743,
+   "2-3": 3646,
+   "4-7": 3513,
+   "8-15": 1908,
+   "16+": 357
   },
-  "reporting": 26176,
-  "fullThisWeek": 25630,
-  "fullThisWeekWithPulse": 10499,
-  "fullBothWeeks": 24837,
-  "regularsThisWeek": 3008,
-  "pctRegularsOfFull": 11.7,
-  "pctRegularsOfPulsing": 28.7,
-  "regularsLastWeek": 3570,
-  "stillRegular": 1870,
-  "stillSeen": 3066,
+  "reporting": 26198,
+  "fullThisWeek": 25638,
+  "fullThisWeekWithPulse": 10639,
+  "fullBothWeeks": 24845,
+  "regularsThisWeek": 3015,
+  "pctRegularsOfFull": 11.8,
+  "pctRegularsOfPulsing": 28.3,
+  "regularsLastWeek": 3572,
+  "stillRegular": 1873,
+  "stillSeen": 3067,
   "pctStillRegular": 52.4,
   "pctStillSeen": 85.9,
   "byRegion": {
    "India": {
-    "reporting": 22805,
-    "fullThisWeek": 22335,
-    "fullThisWeekWithPulse": 8995,
-    "fullBothWeeks": 21641,
-    "regularsThisWeek": 2581,
+    "reporting": 22827,
+    "fullThisWeek": 22343,
+    "fullThisWeekWithPulse": 9122,
+    "fullBothWeeks": 21649,
+    "regularsThisWeek": 2588,
     "pctRegularsOfFull": 11.6,
-    "pctRegularsOfPulsing": 28.7,
-    "regularsLastWeek": 3060,
-    "stillRegular": 1617,
-    "stillSeen": 2619,
-    "pctStillRegular": 52.8,
+    "pctRegularsOfPulsing": 28.4,
+    "regularsLastWeek": 3062,
+    "stillRegular": 1620,
+    "stillSeen": 2620,
+    "pctStillRegular": 52.9,
     "pctStillSeen": 85.6
    },
    "Outside": {
     "reporting": 3371,
     "fullThisWeek": 3295,
-    "fullThisWeekWithPulse": 1504,
+    "fullThisWeekWithPulse": 1517,
     "fullBothWeeks": 3196,
     "regularsThisWeek": 427,
     "pctRegularsOfFull": 13,
-    "pctRegularsOfPulsing": 28.4,
+    "pctRegularsOfPulsing": 28.1,
     "regularsLastWeek": 510,
     "stillRegular": 253,
     "stillSeen": 447,
@@ -367,51 +367,54 @@
   },
   "byInstallAge": {
    "<14d": {
-    "reporting": 625,
-    "fullThisWeek": 372,
-    "fullThisWeekWithPulse": 278,
-    "fullBothWeeks": 2,
-    "regularsThisWeek": 82,
-    "pctRegularsOfFull": 22,
-    "pctRegularsOfPulsing": 29.5,
-    "regularsLastWeek": 1,
+    "reporting": 611,
+    "fullThisWeek": 352,
+    "fullThisWeekWithPulse": 266,
+    "fullBothWeeks": 0,
+    "regularsThisWeek": 77,
+    "pctRegularsOfFull": 21.9,
+    "pctRegularsOfPulsing": 28.9,
+    "regularsLastWeek": 0,
     "stillRegular": 0,
-    "stillSeen": 1,
-    "pctStillRegular": 0,
-    "pctStillSeen": 100
+    "stillSeen": 0,
+    "pctStillRegular": null,
+    "pctStillSeen": null
    },
    "14-60d": {
-    "reporting": 6329,
-    "fullThisWeek": 6319,
-    "fullThisWeekWithPulse": 2305,
-    "fullBothWeeks": 6277,
-    "regularsThisWeek": 709,
-    "pctRegularsOfFull": 11.2,
-    "pctRegularsOfPulsing": 30.8,
-    "regularsLastWeek": 914,
-    "stillRegular": 493,
-    "stillSeen": 797,
-    "pctStillRegular": 53.9,
+    "reporting": 6343,
+    "fullThisWeek": 6331,
+    "fullThisWeekWithPulse": 2337,
+    "fullBothWeeks": 6271,
+    "regularsThisWeek": 714,
+    "pctRegularsOfFull": 11.3,
+    "pctRegularsOfPulsing": 30.6,
+    "regularsLastWeek": 915,
+    "stillRegular": 494,
+    "stillSeen": 798,
+    "pctStillRegular": 54,
     "pctStillSeen": 87.2
    },
    ">60d": {
-    "reporting": 19222,
-    "fullThisWeek": 18939,
-    "fullThisWeekWithPulse": 7916,
-    "fullBothWeeks": 18558,
-    "regularsThisWeek": 2217,
+    "reporting": 19244,
+    "fullThisWeek": 18955,
+    "fullThisWeekWithPulse": 8036,
+    "fullBothWeeks": 18574,
+    "regularsThisWeek": 2224,
     "pctRegularsOfFull": 11.7,
-    "pctRegularsOfPulsing": 28,
-    "regularsLastWeek": 2655,
-    "stillRegular": 1377,
-    "stillSeen": 2268,
+    "pctRegularsOfPulsing": 27.7,
+    "regularsLastWeek": 2657,
+    "stillRegular": 1379,
+    "stillSeen": 2269,
     "pctStillRegular": 51.9,
     "pctStillSeen": 85.4
    }
   }
  },
- "installsTodayIst": 28,
+ "installsTodayIst": 42,
  "installsByHourIst": {
+  "10": 10,
+  "12": 1,
+  "13": 2,
   "00": 4,
   "01": 1,
   "02": 1,
@@ -420,15 +423,10 @@
   "06": 4,
   "07": 7,
   "08": 6,
-  "09": 2
+  "09": 3
  },
  "installsByHourAll": {
-  "2026-11-09T09": 8,
-  "2026-11-09T10": 16,
-  "2026-11-09T11": 15,
-  "2026-11-09T12": 27,
-  "2026-11-09T13": 25,
-  "2026-11-09T14": 13,
+  "2026-11-09T14": 8,
   "2026-11-09T15": 6,
   "2026-11-09T16": 15,
   "2026-11-09T17": 15,
@@ -874,70 +872,75 @@
   "2026-11-30T06": 4,
   "2026-11-30T07": 7,
   "2026-11-30T08": 6,
-  "2026-11-30T09": 2
+  "2026-11-30T09": 3,
+  "2026-11-30T10": 10,
+  "2026-11-30T12": 1,
+  "2026-11-30T13": 2
  },
  "recent": {
   "h1": {
    "hours": 1,
-   "total": 4,
+   "total": 2,
    "byRegion": {
-    "India": 4
+    "India": 2
    },
    "byCountry": {
-    "GB": 2,
-    "IN": 2
+    "US": 2
    },
    "byBand": {
-    "p330": 4
+    "p330": 2
    },
    "byPlatform": {
-    "android": 4
+    "android": 2
    }
   },
   "h6": {
    "hours": 6,
    "total": 22,
    "byRegion": {
-    "India": 17,
-    "USA-Canada": 5
+    "India": 18,
+    "USA-Canada": 2,
+    "Gulf": 2
    },
    "byCountry": {
-    "US": 10,
     "IN": 9,
-    "GB": 3
+    "US": 8,
+    "GB": 5
    },
    "byBand": {
-    "p330": 17,
-    "n360": 3,
-    "n300": 2
+    "p330": 18,
+    "n360": 2,
+    "p180": 2
    },
    "byPlatform": {
-    "android": 17,
-    "ios": 5
+    "android": 19,
+    "ios": 3
    }
   },
   "h24": {
    "hours": 24,
-   "total": 108,
+   "total": 99,
    "byRegion": {
-    "India": 97,
-    "USA-Canada": 9,
-    "UK-Europe": 2
+    "India": 87,
+    "USA-Canada": 8,
+    "UK-Europe": 2,
+    "Gulf": 2
    },
    "byCountry": {
-    "IN": 53,
-    "US": 38,
-    "GB": 17
+    "IN": 50,
+    "US": 37,
+    "GB": 12
    },
    "byBand": {
-    "p330": 97,
-    "n360": 5,
+    "p330": 87,
     "n300": 4,
-    "p0": 2
+    "n360": 4,
+    "p0": 2,
+    "p180": 2
    },
    "byPlatform": {
-    "android": 96,
-    "ios": 12
+    "android": 88,
+    "ios": 11
    }
   }
  },
@@ -991,26 +994,26 @@
  "mauIsDegenerate": false,
  "retentionCurve": {
   "d1": 46.1,
-  "d3": 43,
+  "d3": 42.9,
   "d7": 40.1,
   "d14": 37,
   "d30": 30.7
  },
  "retentionBasis": {
-  "cohorts": 100,
-  "devices": 76250,
+  "cohorts": 101,
+  "devices": 76344,
   "throughDay": 30
  },
- "dauIndia": 2435,
- "dauNri": 395,
+ "dauIndia": 2571,
+ "dauNri": 400,
  "dauByRegion": {
-  "India": 2435,
-  "USA-Canada": 242,
-  "Gulf": 54,
-  "UK-Europe": 46,
+  "India": 2571,
+  "USA-Canada": 234,
+  "Gulf": 61,
+  "UK-Europe": 50,
   "ANZ": 34,
   "SEA-East": 11,
-  "Other": 8
+  "Other": 10
  },
  "cohorts": [
   {
@@ -1137,7 +1140,7 @@
    "d3": 49.2,
    "d7": 47,
    "d14": 44.2,
-   "d30": 38.7
+   "d30": 39.2
   },
   {
    "fo": "2026-08-06",
@@ -1254,7 +1257,7 @@
    "d3": 45.7,
    "d7": 42.7,
    "d14": 39.7,
-   "d30": 33.5
+   "d30": 33.6
   },
   {
    "fo": "2026-08-19",
@@ -1739,7 +1742,7 @@
    "d1": 40.9,
    "d3": 37.6,
    "d7": 33.9,
-   "d14": 28.5,
+   "d14": 28.6,
    "d30": 21.6
   },
   {
@@ -1749,7 +1752,7 @@
    "d3": 36.3,
    "d7": 32.9,
    "d14": 27.6,
-   "d30": 20.1
+   "d30": 20.2
   },
   {
    "fo": "2026-10-13",
@@ -1776,7 +1779,7 @@
    "d3": 44.4,
    "d7": 39.3,
    "d14": 35.8,
-   "d30": 26.8
+   "d30": 27
   },
   {
    "fo": "2026-10-16",
@@ -1830,7 +1833,7 @@
    "d3": 36,
    "d7": 35.2,
    "d14": 32.8,
-   "d30": 26.4
+   "d30": 27.2
   },
   {
    "fo": "2026-10-22",
@@ -1875,7 +1878,7 @@
    "d3": 34.4,
    "d7": 30.5,
    "d14": 27.3,
-   "d30": 8.6
+   "d30": 9.4
   },
   {
    "fo": "2026-10-27",
@@ -1884,7 +1887,7 @@
    "d3": 31.5,
    "d7": 28.7,
    "d14": 25.9,
-   "d30": 7.4
+   "d30": 11.1
   },
   {
    "fo": "2026-10-28",
@@ -1902,7 +1905,7 @@
    "d3": 33.7,
    "d7": 30.3,
    "d14": 24.7,
-   "d30": 7.9
+   "d30": 10.1
   },
   {
    "fo": "2026-10-30",
@@ -1920,7 +1923,7 @@
    "d3": 38.3,
    "d7": 38.3,
    "d14": 31.9,
-   "d30": null
+   "d30": 4.7
   },
   {
    "fo": "2026-11-01",
@@ -1973,7 +1976,7 @@
    "d1": 45.7,
    "d3": 40,
    "d7": 36.4,
-   "d14": 29.3,
+   "d14": 30,
    "d30": null
   },
   {
@@ -1982,16 +1985,16 @@
    "d1": 34.9,
    "d3": 31,
    "d7": 26.2,
-   "d14": 19.7,
+   "d14": 19.9,
    "d30": null
   },
   {
    "fo": "2026-11-08",
    "size": 1173,
-   "d1": 32,
-   "d3": 28.2,
-   "d7": 23.7,
-   "d14": 16.1,
+   "d1": 32.1,
+   "d3": 28.4,
+   "d7": 24,
+   "d14": 16.4,
    "d30": null
   },
   {
@@ -2009,7 +2012,7 @@
    "d1": 40.5,
    "d3": 37.7,
    "d7": 34.5,
-   "d14": 25,
+   "d14": 25.5,
    "d30": null
   },
   {
@@ -2018,7 +2021,7 @@
    "d1": 39.1,
    "d3": 34.7,
    "d7": 30.7,
-   "d14": 15.6,
+   "d14": 16,
    "d30": null
   },
   {
@@ -2043,9 +2046,9 @@
    "fo": "2026-11-14",
    "size": 118,
    "d1": 40.7,
-   "d3": 35.6,
-   "d7": 30.5,
-   "d14": 5.1,
+   "d3": 36.4,
+   "d7": 31.4,
+   "d14": 6.8,
    "d30": null
   },
   {
@@ -2054,7 +2057,7 @@
    "d1": 35.9,
    "d3": 31.7,
    "d7": 21,
-   "d14": 2.4,
+   "d14": 3.6,
    "d30": null
   },
   {
@@ -2063,7 +2066,7 @@
    "d1": 39,
    "d3": 31.7,
    "d7": 23.8,
-   "d14": 0,
+   "d14": 2.5,
    "d30": null
   },
   {
@@ -2071,7 +2074,7 @@
    "size": 137,
    "d1": 39.4,
    "d3": 34.3,
-   "d7": 22.6,
+   "d7": 23.4,
    "d14": null,
    "d30": null
   },
@@ -2087,9 +2090,9 @@
   {
    "fo": "2026-11-19",
    "size": 119,
-   "d1": 37,
-   "d3": 31.9,
-   "d7": 18.5,
+   "d1": 37.8,
+   "d3": 32.8,
+   "d7": 20.2,
    "d14": null,
    "d30": null
   },
@@ -2115,8 +2118,8 @@
    "fo": "2026-11-22",
    "size": 130,
    "d1": 33.1,
-   "d3": 23.8,
-   "d7": 9.2,
+   "d3": 24.6,
+   "d7": 10,
    "d14": null,
    "d30": null
   },
@@ -2125,7 +2128,7 @@
    "size": 170,
    "d1": 24.1,
    "d3": 15.3,
-   "d7": null,
+   "d7": 4,
    "d14": null,
    "d30": null
   },
@@ -2141,8 +2144,8 @@
   {
    "fo": "2026-11-25",
    "size": 63,
-   "d1": 20.6,
-   "d3": 11.1,
+   "d1": 22.2,
+   "d3": 14.3,
    "d7": null,
    "d14": null,
    "d30": null
@@ -2150,8 +2153,8 @@
   {
    "fo": "2026-11-26",
    "size": 77,
-   "d1": 16.9,
-   "d3": 3.9,
+   "d1": 19.5,
+   "d3": 6.5,
    "d7": null,
    "d14": null,
    "d30": null
@@ -2159,8 +2162,8 @@
   {
    "fo": "2026-11-27",
    "size": 64,
-   "d1": 25,
-   "d3": null,
+   "d1": 26.6,
+   "d3": 0,
    "d7": null,
    "d14": null,
    "d30": null
@@ -2177,7 +2180,7 @@
   {
    "fo": "2026-11-29",
    "size": 99,
-   "d1": null,
+   "d1": 2.9,
    "d3": null,
    "d7": null,
    "d14": null,
@@ -2185,7 +2188,7 @@
   },
   {
    "fo": "2026-11-30",
-   "size": 21,
+   "size": 35,
    "d1": null,
    "d3": null,
    "d7": null,
@@ -2318,7 +2321,7 @@
    "d3": 48.1,
    "d7": 46.8,
    "d14": 44.2,
-   "d30": 37.8
+   "d30": 38.5
   },
   {
    "fo": "2026-08-06",
@@ -2449,7 +2452,7 @@
   {
    "fo": "2026-08-20",
    "size": 6521,
-   "d1": 43.8,
+   "d1": 43.9,
    "d3": 40.9,
    "d7": 39.1,
    "d14": 36.1,
@@ -2930,7 +2933,7 @@
    "d3": 34.8,
    "d7": 31.2,
    "d14": 26.1,
-   "d30": 19.1
+   "d30": 19.3
   },
   {
    "fo": "2026-10-13",
@@ -3011,7 +3014,7 @@
    "d3": 29,
    "d7": 29,
    "d14": 27.1,
-   "d30": 20.6
+   "d30": 21.5
   },
   {
    "fo": "2026-10-22",
@@ -3056,7 +3059,7 @@
    "d3": 33.6,
    "d7": 29.4,
    "d14": 26.1,
-   "d30": 9.2
+   "d30": 10.1
   },
   {
    "fo": "2026-10-27",
@@ -3065,7 +3068,7 @@
    "d3": 30.8,
    "d7": 27.9,
    "d14": 25,
-   "d30": 6.7
+   "d30": 10.6
   },
   {
    "fo": "2026-10-28",
@@ -3083,7 +3086,7 @@
    "d3": 34.2,
    "d7": 30.4,
    "d14": 26.6,
-   "d30": 8.9
+   "d30": 11.4
   },
   {
    "fo": "2026-10-30",
@@ -3101,7 +3104,7 @@
    "d3": 39.1,
    "d7": 39.1,
    "d14": 32.6,
-   "d30": null
+   "d30": 4.7
   },
   {
    "fo": "2026-11-01",
@@ -3154,7 +3157,7 @@
    "d1": 37.2,
    "d3": 33.6,
    "d7": 31,
-   "d14": 23,
+   "d14": 23.9,
    "d30": null
   },
   {
@@ -3163,16 +3166,16 @@
    "d1": 33.4,
    "d3": 30,
    "d7": 25.3,
-   "d14": 18.5,
+   "d14": 18.7,
    "d30": null
   },
   {
    "fo": "2026-11-08",
    "size": 1113,
-   "d1": 30.7,
-   "d3": 27.2,
-   "d7": 22.8,
-   "d14": 15.6,
+   "d1": 30.9,
+   "d3": 27.4,
+   "d7": 23.1,
+   "d14": 15.9,
    "d30": null
   },
   {
@@ -3190,7 +3193,7 @@
    "d1": 39,
    "d3": 37,
    "d7": 34,
-   "d14": 26,
+   "d14": 26.5,
    "d30": null
   },
   {
@@ -3224,9 +3227,9 @@
    "fo": "2026-11-14",
    "size": 107,
    "d1": 38.3,
-   "d3": 32.7,
-   "d7": 28,
-   "d14": 5.6,
+   "d3": 33.6,
+   "d7": 29,
+   "d14": 6.5,
    "d30": null
   },
   {
@@ -3235,7 +3238,7 @@
    "d1": 34,
    "d3": 29.3,
    "d7": 19.3,
-   "d14": 2,
+   "d14": 3.3,
    "d30": null
   },
   {
@@ -3244,7 +3247,7 @@
    "d1": 35.9,
    "d3": 28.9,
    "d7": 21.8,
-   "d14": 0,
+   "d14": 2.8,
    "d30": null
   },
   {
@@ -3252,7 +3255,7 @@
    "size": 117,
    "d1": 38.5,
    "d3": 32.5,
-   "d7": 21.4,
+   "d7": 22.2,
    "d14": null,
    "d30": null
   },
@@ -3268,9 +3271,9 @@
   {
    "fo": "2026-11-19",
    "size": 111,
-   "d1": 33.3,
-   "d3": 28.8,
-   "d7": 17.1,
+   "d1": 34.2,
+   "d3": 29.7,
+   "d7": 18.9,
    "d14": null,
    "d30": null
   },
@@ -3296,8 +3299,8 @@
    "fo": "2026-11-22",
    "size": 120,
    "d1": 30.8,
-   "d3": 22.5,
-   "d7": 8.3,
+   "d3": 23.3,
+   "d7": 9.2,
    "d14": null,
    "d30": null
   },
@@ -3306,7 +3309,7 @@
    "size": 155,
    "d1": 22.6,
    "d3": 14.8,
-   "d7": null,
+   "d7": 4.3,
    "d14": null,
    "d30": null
   },
@@ -3322,8 +3325,8 @@
   {
    "fo": "2026-11-25",
    "size": 63,
-   "d1": 20.6,
-   "d3": 11.1,
+   "d1": 22.2,
+   "d3": 14.3,
    "d7": null,
    "d14": null,
    "d30": null
@@ -3331,8 +3334,8 @@
   {
    "fo": "2026-11-26",
    "size": 67,
-   "d1": 17.9,
-   "d3": 3,
+   "d1": 20.9,
+   "d3": 6,
    "d7": null,
    "d14": null,
    "d30": null
@@ -3340,8 +3343,8 @@
   {
    "fo": "2026-11-27",
    "size": 61,
-   "d1": 26.2,
-   "d3": null,
+   "d1": 27.9,
+   "d3": 0,
    "d7": null,
    "d14": null,
    "d30": null
@@ -3358,7 +3361,7 @@
   {
    "fo": "2026-11-29",
    "size": 91,
-   "d1": null,
+   "d1": 3,
    "d3": null,
    "d7": null,
    "d14": null,
@@ -3366,7 +3369,7 @@
   },
   {
    "fo": "2026-11-30",
-   "size": 17,
+   "size": 29,
    "d1": null,
    "d3": null,
    "d7": null,
@@ -4092,8 +4095,8 @@
    "d1": 62.3,
    "d3": 57.4,
    "d7": 53.3,
-   "d14": 47.5,
-   "d30": 38.5
+   "d14": 48.4,
+   "d30": 39.3
   },
   {
    "fo": "2026-10-12",
@@ -4129,7 +4132,7 @@
    "d3": 68.9,
    "d7": 61,
    "d14": 54.9,
-   "d30": 44.5
+   "d30": 45.1
   },
   {
    "fo": "2026-10-16",
@@ -4335,7 +4338,7 @@
    "d1": 54.4,
    "d3": 44.1,
    "d7": 38.2,
-   "d14": 33.8,
+   "d14": 35.3,
    "d30": null
   },
   {
@@ -4371,7 +4374,7 @@
    "d1": 64,
    "d3": 60,
    "d7": 56,
-   "d14": 28,
+   "d14": 32,
    "d30": null
   },
   {
@@ -4398,7 +4401,7 @@
    "d1": 63.6,
    "d3": 63.6,
    "d7": 54.5,
-   "d14": 0,
+   "d14": 9.1,
    "d30": null
   },
   {
@@ -4529,7 +4532,7 @@
   },
   {
    "fo": "2026-11-30",
-   "size": 4,
+   "size": 6,
    "d1": null,
    "d3": null,
    "d7": null,
@@ -4540,10 +4543,10 @@
  "retention": {
   "note": "survival retention — device seen again on/after day N (N రోజుల తర్వాత కూడా వస్తున్నారు); size-weighted across matured cohorts",
   "d1": 45.3,
-  "d7": 39.3,
+  "d7": 39.2,
   "india": {
    "d1": 43.4,
-   "d7": 37.5
+   "d7": 37.4
   },
   "nri": {
    "d1": 65.9,
@@ -4552,33 +4555,33 @@
  },
  "npByRegion": {
   "india": {
-   "(not reported)": 25577,
-   "g": 24844,
-   "d": 23810,
+   "(not reported)": 25576,
+   "g": 24848,
+   "d": 23819,
    "u": 1006
   },
   "nri": {
    "g": 2574,
-   "d": 2515,
+   "d": 2517,
    "u": 884,
    "(not reported)": 866
   }
  },
  "byNotifPerm": {
-  "g": 27418,
-  "(not reported)": 26443,
-  "d": 26325,
+  "g": 27422,
+  "(not reported)": 26442,
+  "d": 26336,
   "u": 1890
  },
  "byNotifVolume": {
-  "o:set+t": 8702,
-  "o:set": 2557,
-  "o:x+t": 2368,
-  "x+t": 1411,
+  "o:set+t": 8706,
+  "o:set": 2560,
+  "o:x+t": 2364,
+  "x+t": 1413,
   "seen": 1392,
-  "o:x": 1134,
-  "set+t": 914,
-  "x": 830,
+  "o:x": 1136,
+  "set+t": 915,
+  "x": 832,
   "set": 480,
   "p:set+t": 108,
   "p:x+t": 65,
@@ -4588,12 +4591,12 @@
  },
  "notifPrefs": {
   "streams": {
-   "vtrzf": 30410,
-   "vtrzfb": 2733,
+   "vtrzf": 30421,
+   "vtrzfb": 2736,
    "f": 109,
    "vtzf": 80,
    "-": 73,
-   "trzf": 61,
+   "trzf": 62,
    "vtrf": 59,
    "vtf": 53,
    "zf": 31,
@@ -4642,13 +4645,13 @@
    "b": 8
   },
   "changes": {
-   "o": 11001,
-   "c": 1381,
+   "o": 11007,
+   "c": 1382,
    "s": 467,
    "p": 140
   },
   "changeDays": {
-   "os@20260901": 1444,
+   "os@20260901": 1443,
    "os@20260902": 863,
    "os@20260903": 843,
    "os@20260913": 616,
@@ -4689,8 +4692,8 @@
    "os@20260927": 51,
    "os@20261110": 50,
    "os@20260916": 49,
+   "os@20261123": 48,
    "os@20260928": 47,
-   "os@20261123": 47,
    "os@20261018": 47,
    "os@20260923": 45,
    "os@20260919": 45,
@@ -4739,9 +4742,9 @@
    "cs@20261005": 26,
    "cs@20261007": 26,
    "cs@20261108": 26,
+   "os@20261119": 25,
    "os@20261007": 25,
    "os@20261031": 24,
-   "os@20261119": 24,
    "cs@20261107": 24,
    "cs@20261008": 24,
    "os@20261027": 24,
@@ -4799,6 +4802,7 @@
    "cs@20260915": 11,
    "s@20261011": 11,
    "s@20260907": 11,
+   "os@20261127": 11,
    "s@20261012": 10,
    "s@20260902": 10,
    "cs@20261113": 10,
@@ -4821,7 +4825,6 @@
    "s@20260923": 8,
    "os@20261118": 8,
    "s@20261014": 8,
-   "os@20261127": 8,
    "os@20261125": 8,
    "s@20261105": 7,
    "s@20261030": 7,
@@ -4852,13 +4855,13 @@
    "s@20261023": 5,
    "cs@20261124": 5,
    "s@20261008": 5,
-   "s@20261117": 5,
    "s@20261027": 5,
    "s@20260910": 5,
    "s@20261019": 4,
    "s@20261111": 4,
    "s@20261115": 4,
    "cs@20261128": 4,
+   "s@20261117": 4,
    "s@20261020": 4,
    "s@20261110": 4,
    "s@20261026": 4,
@@ -4897,10 +4900,13 @@
    "s@20261127": 2,
    "s@20261122": 2,
    "s@20261116": 2,
+   "os@20261130": 2,
    "cs@20261127": 1,
    "s@20260831": 1,
+   "cs@20261130": 1,
    "s@20260919": 1,
    "s@20261103": 1,
+   "s@20261129": 1,
    "s@20261114": 1,
    "ps@20260906": 1,
    "s@20261128": 1,
@@ -4908,76 +4914,76 @@
    "s@20261021": 1,
    "s@20261126": 1
   },
-  "changedIndia": 11206,
-  "changedNri": 1783
+  "changedIndia": 11212,
+  "changedNri": 1784
  },
  "interest": {
   "ponthana": {
-   "phones": 936,
-   "made": 2397,
+   "phones": 938,
+   "made": 2399,
    "sent": 393,
-   "sendRate": 23,
+   "sendRate": 22,
    "sharers": 211,
-   "india": 799,
-   "nri": 137
+   "india": 800,
+   "nri": 138
   },
   "birthday": {
-   "phones": 822,
-   "revealed": 1361,
+   "phones": 824,
+   "revealed": 1365,
    "sent": 289,
    "sendRate": 20,
    "sharers": 166,
-   "india": 731,
+   "india": 733,
    "nri": 91
   },
   "nitya": {
    "note": "starts = సులువు + వివరమైన (each start bumps exactly one); opened under-counts on phones that ran the pre-2026-09-26 pulseCounts race",
-   "phones": 17191,
-   "opened": 5686,
-   "starts": 5684,
-   "simple": 3998,
-   "detailed": 1686,
-   "preferDetailed": 562,
-   "preferSimple": 1964,
-   "finished": 1950,
+   "phones": 17192,
+   "opened": 5698,
+   "starts": 5696,
+   "simple": 4006,
+   "detailed": 1690,
+   "preferDetailed": 564,
+   "preferSimple": 1966,
+   "finished": 1956,
    "finishRate": 8,
    "finishPerStart": 34,
-   "lampsEver": 1798,
-   "lamps30": 1149,
+   "lampsEver": 1804,
+   "lamps30": 1151,
    "heldThisMonth": 10,
    "medianLamps30": 0,
    "shares": 35,
    "sharers": 31,
-   "obsDaysShown": 44252,
-   "obsDayStarts": 1927,
+   "obsDaysShown": 44255,
+   "obsDayStarts": 1929,
    "obsStartRate": 4,
    "litRun": {
-    "finishers": 1287,
-    "litToday": 23,
+    "finishers": 1289,
+    "litToday": 25,
     "ge3": 0,
     "ge7": 0,
     "median": 0
    }
   },
   "japa": {
-   "phones": 7392,
-   "opened": 23159,
-   "japas": 2121492,
+   "phones": 7408,
+   "opened": 23244,
+   "japas": 2139233,
    "medianJapas": 0,
-   "repeatDays": 1154,
+   "repeatDays": 1161,
    "medianDays": 0,
-   "vows": 415,
+   "vows": 417,
    "byVow": {
-    "1008": 174,
+    "1008": 175,
     "10008": 45,
-    "100000": 196
+    "100000": 197
    },
    "byBeads": {
     "11": 711,
     "21": 182,
-    "27": 42,
+    "27": 41,
     "54": 67,
-    "108": 3303
+    "108": 3311
    }
   }
  },
@@ -4988,28 +4994,28 @@
   "daysToChavithi": 0,
   "festival": {
    "size": 48057,
-   "active7": 5552,
-   "active7Pct": 11.6,
-   "runupReturn": 18010,
+   "active7": 5660,
+   "active7Pct": 11.8,
+   "runupReturn": 18014,
    "runupPct": 37.5,
-   "chavithiReturn": 16894,
+   "chavithiReturn": 16898,
    "chavithiPct": 35.2
   },
   "organic": {
    "size": 4535,
-   "active7": 764,
-   "active7Pct": 16.8,
-   "runupReturn": 1890,
+   "active7": 779,
+   "active7Pct": 17.2,
+   "runupReturn": 1891,
    "runupPct": 41.7,
-   "chavithiReturn": 1833,
+   "chavithiReturn": 1834,
    "chavithiPct": 40.4
   }
  },
  "byTopicSet": {
-  "(not reported)": 46052,
-  "all,android,lang-te,tzb,tzb-p330": 6135,
-  "all,android,lang-en,tzb,tzb-p330": 968,
-  "all,ios,lang-te,tzb,tzb-p330": 326,
+  "(not reported)": 46053,
+  "all,android,lang-te,tzb,tzb-p330": 6134,
+  "all,android,lang-en,tzb,tzb-p330": 967,
+  "all,ios,lang-te,tzb,tzb-p330": 324,
   "all,ios,lang-en,tzb,tzb-p330": 100,
   "all,ios,lang-te,tzb,tzb-n240": 43,
   "all,android,lang-te,tzb,tzb-n240": 43,
@@ -5230,7 +5236,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-msajr2zqtkkybv6h35": 1,
   "all,ios,lang-en,tzb,tzb-n480,dvc-msajur96mrgeypx2rn": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msajvpx0gi240pgbpo": 1,
-  "all,android,lang-te,tzb,tzb-p330,dvc-msajw8wkz0l1mhwzf3": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-msajw8wkz0l1mhwzf3": 1,
   "all,ios,lang-te,tzb,tzb-n360,dvc-msajx45t86h25v7b5c": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-msak011j7td9oykqrf": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msak43dnuu5irxg49e": 1,
@@ -6121,6 +6127,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-msgkw7qxf87osd3lg8": 1,
   "all,ios,lang-en,tzb,tzb-n300,dvc-msgmkmxpwuseq5o2n2": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msgn3897wihbon058z": 1,
+  "all,ios,lang-en,tzb,tzb-p330,dvc-msgqay4s4k9j4m37fv": 1,
   "all,android,lang-te,tzb,tzb-n360,dvc-msgqh7kr0g4qit2vxe": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-msgsu3uh9imx4ziee5": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-msgu85avox1uha3wzp": 1,
@@ -6987,7 +6994,7 @@
   "all,ios,lang-te,tzb,tzb-p330,dvc-msx7zopvydt3l7pyqm": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msx80qk7l9qjl3t01l": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msx81gvp1tl25hk5rf": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-msx821hbw5y9ltnklu": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-msx821hbw5y9ltnklu": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msx82a2m2feh8z23ac": 1,
   "all,ios,lang-te,tzb,tzb-p240,dvc-msx82s4jk5j1eo1wk6": 1,
   "all,ios,lang-te,tzb,tzb-n360,dvc-msx83mtn9p5be7ibv3": 1,
@@ -7194,7 +7201,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-msxck0ih7e5pefpsg4": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msxcl0lj1znrkaq1rt": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msxclzq4x3wohpmh7e": 1,
-  "all,android,lang-te,tzb,tzb-n300,dvc-msxcnamqifeij1uj8j": 1,
+  "all,android,lang-en,tzb,tzb-n300,dvc-msxcnamqifeij1uj8j": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msxcnq25e4g4u2lr7t": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msxco7l1dmzhbfuegw": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-msxcpdbly90ndryzxe": 1,
@@ -7621,7 +7628,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-msxjk0ntaiwf9dzear": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msxjkamewzpfkdaux9": 1,
   "all,ios,lang-te,tzb,tzb-p120,dvc-msxjkgypbz5c2dy09e": 1,
-  "all,android,lang-te,tzb,tzb-p330,dvc-msxjkhxbvosqrk227": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-msxjkhxbvosqrk227": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msxjl314k5lquvfdwe": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msxjllv2sipqtzx5yb": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msxjmfjrsztfubkkan": 1,
@@ -9766,7 +9773,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-msy8yj9zoisbxaki2n": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msy8z3xopxd90ymhyp": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msy8z8t8r7e6fhb7fq": 1,
-  "all,ios,lang-te,tzb,tzb-p780,dvc-msy8zlpg54qtpgsqo3": 1,
+  "all,ios,lang-en,tzb,tzb-p780,dvc-msy8zlpg54qtpgsqo3": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msy8zm8wn6le4681nz": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-msy8zmviy9t2tdp45i": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msy8zrx9aae646paxd": 1,
@@ -10513,7 +10520,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-msycdsvnysvsm9qd2v": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msycdxt7wqabag2p7n": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msycdzel4c090kz73h": 1,
-  "all,android,lang-te,tzb,tzb-p330,dvc-msyce3i51t8t46iibt": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-msyce3i51t8t46iibt": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msycegwotq4rxt92yw": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-msycehqsvqwm1uov2t": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msycej0j9qk6ll6kj1": 1,
@@ -12290,7 +12297,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-msyk7vrc48rophe3yq": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyk84ruf7ot4k8i4d": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyk8fen9tr2n39uny": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-msyk8mszbr34zv6ri4": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-msyk8mszbr34zv6ri4": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyk8oj1ei5qjv1smj": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyk8sunjjg0v6b8yq": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyk8xryd7fcir9wg4": 1,
@@ -12489,6 +12496,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-msylgml3c4slfuf9zo": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msylgodcmqmj5h6ljm": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msylgr375ksv35h0l9": 1,
+  "all,ios,lang-te,tzb,tzb-p330,dvc-msylh1yej4n2cs4d67": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msylhchrnnp80jaij2": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msylhfiq0p1wmb12hd": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msylhhg78fq2zknen4": 1,
@@ -12999,6 +13007,7 @@
   "all,ios,lang-te,tzb,tzb-p330,dvc-msyoztahxzmjmp3b48": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyp0bxvum2twabn9w": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-msyp0g6xch0z4agrwr": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-msyp0iovswzpmmkfmc": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyp0uncxmys3y6ynm": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyp12r4gt9fg5675z": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyp1iwly6lpyt2lxf": 1,
@@ -13308,7 +13317,7 @@
   "all,ios,lang-en,tzb,tzb-n240,dvc-msyqzqy97eyw96laih": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyqzyo7uljx60vi5u": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyr05vpwzrvavs8xw": 1,
-  "all,android,lang-en,tzb,tzb-n360,dvc-msyr06p7x01nnnbl6u": 1,
+  "all,android,lang-te,tzb,tzb-n360,dvc-msyr06p7x01nnnbl6u": 1,
   "all,android,lang-te,tzb,tzb-p240,dvc-msyr0hmaaw4p5ij0lh": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyr0md7bfy1hrhbdk": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyr0z35nopbueocdf": 1,
@@ -13928,6 +13937,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-msyv5v86tsyitw8alb": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyv5yver491o1v1tm": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-msyv6gm0810aku9b6o": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-msyv6l6d1hkmvhklxn": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyv6wibiov6w2sbhq": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-msyv76ged13c2o637j": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msyv7j12k1o85k4e1f": 1,
@@ -14161,7 +14171,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-msywh7m33yy6366bw4": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msywhfcai8ccxbw5kf": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msywhhdsuqp4c9kpyh": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-msywhosipcs1lzpdeh": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-msywhosipcs1lzpdeh": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-msywhtxkycotfxtf77": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msywhx4xnmo50ng5f7": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msywhy558e8ri8pmel": 1,
@@ -14675,7 +14685,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-msz253lo25jgu9i9kc": 1,
   "all,ios,lang-en,tzb,tzb-n300,dvc-msz25g0folucwpif1m": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msz27lo7akzp1nbf8h": 1,
-  "all,android,lang-te,tzb,tzb-p330,dvc-msz286qlj8ttzqae2s": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-msz286qlj8ttzqae2s": 1,
   "all,ios,lang-te,tzb,tzb-p660,dvc-msz28kxg1jjqr3dl6w": 1,
   "all,android,lang-te,tzb,tzb-p240,dvc-msz28mdf7f2svw6zak": 1,
   "all,ios,lang-te,tzb,tzb-n420,dvc-msz29jp6cx9dql6vht": 1,
@@ -15029,7 +15039,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mszfblhmyguti3xpqm": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mszfcbq5r3e3ne5trv": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mszfcxdf5lctu3cyvn": 1,
-  "all,ios,lang-en,tzb,tzb-p330,dvc-mszfdawbnrr17gx53v": 1,
+  "all,ios,lang-te,tzb,tzb-p330,dvc-mszfdawbnrr17gx53v": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mszfdn2ifg9s3kbe6z": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mszfdscvvq6svk51qp": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mszfes1dmol4zxvr6n": 1,
@@ -16020,6 +16030,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-msznn9yydb1nv0vzzw": 1,
   "all,android,lang-en,tzb,tzb-p600,dvc-msznnk2u8wdp9yj6kb": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mszno674j20aqtc3ng": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-msznoo3ke8k3vy2scd": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msznoqfiyfojvmi82w": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msznoundrle7peuspe": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-msznp7qm9u56jkhhax": 1,
@@ -18180,7 +18191,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mt09d2oikkilqzgvw6": 1,
   "all,android,lang-te,tzb,tzb-p180,dvc-mt09dgiq75lk9t2p3u": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt09dl1nvd0jo9amkr": 1,
-  "all,android,lang-te,tzb,tzb-p330,dvc-mt09dzwlfkykciwye8": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-mt09dzwlfkykciwye8": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt09e96k3bgvb9s3d8": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt09evjnzvjh63gwm6": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mt09fweq96hl4b2b4r": 1,
@@ -18409,7 +18420,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mt0bvv9mnxwv33yfqw": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt0bwamo6zhuszbvfi": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt0bwu1b4ff65u5ef4": 1,
-  "all,android,lang-te,tzb,tzb-p330,dvc-mt0bxy947pt73mmh96": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-mt0bxy947pt73mmh96": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt0by1m8p66ffxm6tc": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt0by33z3w10dtqh1p": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt0bz5fars1cbrqofw": 1,
@@ -18637,7 +18648,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mt0fgnpcuw13w4zwdu": 1,
   "all,android,lang-en,tzb,tzb-p600,dvc-mt0fh8gkzdole8ywft": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt0fh9h06eqiroao9f": 1,
-  "all,ios,lang-en,tzb,tzb-n360,dvc-mt0fjtece4goc0cftd": 1,
+  "all,ios,lang-te,tzb,tzb-n360,dvc-mt0fjtece4goc0cftd": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt0fk8frhvebb15cmo": 1,
   "all,ios,lang-te,tzb,tzb-n420,dvc-mt0fkg3snxp768ovvp": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt0fkjb99298fjz8fi": 1,
@@ -20624,7 +20635,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mt1qnsi2bb5awbfyst": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mt1qp7ntqr8ivj9j5b": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt1qq593l7fp67seny": 1,
-  "all,ios,lang-en,tzb,tzb-p330,dvc-mt1qqfgspvxt2sntsx": 1,
+  "all,ios,lang-te,tzb,tzb-p330,dvc-mt1qqfgspvxt2sntsx": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt1qqfosu90eu9a728": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt1qqhp839uzmsa5e7": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt1qreeniivvq9r205": 1,
@@ -20894,7 +20905,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mt1ycnz1gdp3jx0enq": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mt1yed8zlr2f73mlz6": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt1yg8b4pv5m2xdr1k": 1,
-  "all,ios,lang-te,tzb,tzb-p330,dvc-mt1yk5gfn1eh6fy18i": 1,
+  "all,ios,lang-en,tzb,tzb-p330,dvc-mt1yk5gfn1eh6fy18i": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mt1yn597jv6wjie643": 1,
   "all,android,lang-te,tzb,tzb-n360,dvc-mt1z25jh6jmc2fkemh": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt1zhr9u0ni4ofnx4t": 1,
@@ -21059,7 +21070,7 @@
   "all,ios,lang-te,tzb,tzb-n300,dvc-mt2b0blccq2ie5mgce": 1,
   "all,android,lang-en,tzb,tzb-p0,dvc-mt2b0hbvqn78q9o3tx": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2b1tnubdrou84ilk": 1,
-  "all,ios,lang-en,tzb,tzb-n360,dvc-mt2b1x1bwkdocfgkoq": 1,
+  "all,ios,lang-te,tzb,tzb-n360,dvc-mt2b1x1bwkdocfgkoq": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2b2j7cyg9js6ysoq": 1,
   "all,ios,lang-te,tzb,tzb-n240,dvc-mt2b3un5eolbfaos5i": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2b4wlefemv3qjw77": 1,
@@ -21127,7 +21138,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2d4c0ta1h28p0kme": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2d683ovu2s5comzc": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2d6xgpv4aqwufeui": 1,
-  "all,android,lang-te,tzb,tzb-p330,dvc-mt2d9qpyx2moq0a6nb": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-mt2d9qpyx2moq0a6nb": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mt2dadtvr761mlcgex": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2daoi53exrei4phd": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2dbc26ab7ltylq5x": 1,
@@ -21586,7 +21597,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2tbsahrarvwbnxtf": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2tc66qnpnxihmnrc": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2tew6knpwykby9rh": 1,
-  "all,ios,lang-en,tzb,tzb-p330,dvc-mt2tf6b28xqa31eqqp": 1,
+  "all,ios,lang-te,tzb,tzb-p330,dvc-mt2tf6b28xqa31eqqp": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2tfs58975heeexag": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2tgy7xk4y4hgkrb6": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt2th0mb3sycym9uoz": 1,
@@ -21985,7 +21996,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mt4j3iu0b792ocofjb": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt4jceyzn11jxk5yoh": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mt4je8mtakilryf15v": 1,
-  "all,android,lang-te,tzb,tzb-p330,dvc-mt4jjhpofg5937aozw": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-mt4jjhpofg5937aozw": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mt4jm6wsxfkz79mbjq": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mt4jor8hfaq59ob7su": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mt4jp5giz7p5jm40ia": 1,
@@ -23124,7 +23135,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mtd81sv2u6yxr2ihs9": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mtd8g817ate17iy6nr": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtd8x6vslxjw9inqw8": 1,
-  "all,ios,lang-te,tzb,tzb-p330,dvc-mtd9yzz5e9xpbjyb3j": 1,
+  "all,ios,lang-en,tzb,tzb-p330,dvc-mtd9yzz5e9xpbjyb3j": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtdaeb2ir7tae0z1bo": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mtdavm4zt30ge6nuix": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtdbic6l7pz37nfx7x": 1,
@@ -23290,7 +23301,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mtfrimcgt7tif90omr": 1,
   "all,ios,lang-te,tzb,tzb-n300,dvc-mtfs2snanzng528bmy": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtfs7gfonez1pxns50": 1,
-  "all,ios,lang-en,tzb,tzb-p330,dvc-mtfscgtbtttx6bfkju": 1,
+  "all,ios,lang-te,tzb,tzb-p330,dvc-mtfscgtbtttx6bfkju": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtfsedy7cn2ke0fbvn": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtfsne7vtfydac6ilr": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtft5j4naexkzaennl": 1,
@@ -23842,7 +23853,7 @@
   "all,ios,lang-te,tzb,tzb-p330,dvc-mtl7oautpoo7g0qz45": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtl83diwlmj6ysyprf": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtl8452ww8atavsyje": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mtl8b09mgmqlvigpym": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mtl8b09mgmqlvigpym": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mtl8dxgwpxh1duu3vi": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtl8iyow44yw9z9tuh": 1,
   "all,android,lang-te,tzb,tzb-p240,dvc-mtl8m4ea93zeq7g958": 1,
@@ -23921,7 +23932,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mtlm091esiepv7md75": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mtlm0th8nz78nkxeod": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtlm18ugn76a11rupb": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mtlmikjmzuyfes8iab": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mtlmikjmzuyfes8iab": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtlmjqz0f9f35lj35t": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtlmkwifz2iyp1l0w9": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtlmmsuikukucugjvl": 1,
@@ -24334,7 +24345,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mtpp4od8zkjdulj065": 1,
   "all,ios,lang-en,tzb,tzb-p330,dvc-mtpp4utvwk6u6dr3dg": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtppbov6vzxuu3920h": 1,
-  "all,ios,lang-te,tzb,tzb-p660,dvc-mtpprprd33ngwaqi1n": 1,
+  "all,ios,lang-en,tzb,tzb-p660,dvc-mtpprprd33ngwaqi1n": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtpqbrfjnz3yr1jqcw": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mtpqfiea6zaiapzbuv": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtpqwlrwev4nqy9d7a": 1,
@@ -25178,7 +25189,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-mtyk1c6496aoosa7a1": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtyk711itcya7lfm8n": 1,
   "all,ios,lang-te,tzb,tzb-p480,dvc-mtykis5azcfl6ol6jr": 1,
-  "all,ios,lang-en,tzb,tzb-p330,dvc-mtykkn1jam0c2a82am": 1,
+  "all,ios,lang-te,tzb,tzb-p330,dvc-mtykkn1jam0c2a82am": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtykmah6i2x7osejwi": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mtykp4o5p0ge0ruy2j": 1,
   "all,ios,lang-te,tzb,tzb-n300,dvc-mtykxe5tcnjeyiln6u": 1,
@@ -25967,7 +25978,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mtzzvujr1hx2vwndxa": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mtzzwyq9jtf457akoz": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mtzzylmoxh5uc5tw9b": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mtzzzebuiydo5fh549": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mtzzzebuiydo5fh549": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mtzzzgyuva37unqn78": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mu000xxmtawwqalg4m": 1,
   "all,ios,lang-te,tzb,tzb-p120,dvc-mu002qlk7xnbqm8kmk": 1,
@@ -27017,7 +27028,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-muc5tipdug6qbe5djs": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-muc74258omisb39dyf": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-muc74meg0imvinf2bx": 1,
-  "all,ios,lang-te,tzb,tzb-p330,dvc-muc7e9f877hfx1xv5n": 1,
+  "all,ios,lang-en,tzb,tzb-p330,dvc-muc7e9f877hfx1xv5n": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-muc7epep6wfqxauhs7": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-muc7z5er3ijfx95nyr": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-muc8046fce99ufpbuo": 1,
@@ -27045,7 +27056,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mucnaopgq76g6axqb9": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-muco2kb16qcagxfexp": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mucoyk564996kgkmpz": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mucpefm18j8ja4ns9i": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mucpefm18j8ja4ns9i": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mucpn604gj1w3wmv2f": 1,
   "all,ios,lang-en,tzb,tzb-n300,dvc-mucq8kbnrbazt0aojv": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mucqnp0wpak67py5lk": 1,
@@ -27135,7 +27146,7 @@
   "all,ios,lang-te,tzb,tzb-p330,dvc-muf1r8rhpt9o7t4mc4": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-muf1uflqluj6d1wsgo": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-muf1ywf00r0gyrhizx": 1,
-  "all,ios,lang-en,tzb,tzb-p330,dvc-muf2xaej38snq7440q": 1,
+  "all,ios,lang-te,tzb,tzb-p330,dvc-muf2xaej38snq7440q": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-muf3ubfk0t1sy1fpm1": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-muf4srse9vpkuflu5q": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-muf50m0666cwt43d8x": 1,
@@ -27780,7 +27791,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mv11yzsl2zvekplq3f": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mv124an1uxoccpzd3f": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mv12aclkgjmykzq2l": 1,
-  "all,android,lang-te,tzb,tzb-p330,dvc-mv12b3ffapejqubmi0": 1,
+  "all,android,lang-te,tzb,tzb-p240,dvc-mv12b3ffapejqubmi0": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mv12biuwa3jjck1tak": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mv12f2dx0toakhygba": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mv12jcsmgu1ouzlt0z": 1,
@@ -28531,7 +28542,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mv2le1sir8oqa52ims": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mv2lehcaej38h8xmlb": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mv2lffmiyq7svffqf": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mv2lh199frae3m6gn7": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mv2lh199frae3m6gn7": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mv2lhs6tkdysqboqsn": 1,
   "all,android,lang-te,tzb,tzb-p180,dvc-mv2lhxmc9c98p7u29l": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mv2lk1xv1v6l2xdjua": 1,
@@ -29354,7 +29365,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mv3xbh0n0s8xjpb6gj": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mv3xg8ykso1c55l3pw": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mv3xglt5ywob84gfbm": 1,
-  "all,android,lang-en,tzb,tzb-p180,dvc-mv3xrmu6ekv8ysvr90": 1,
+  "all,android,lang-te,tzb,tzb-p180,dvc-mv3xrmu6ekv8ysvr90": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mv3y3j8b36t6q5mtv2": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mv3y3jeztdcfh0sq1k": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mv3y53ykjcg9trer7r": 1,
@@ -30359,7 +30370,7 @@
   "all,android,lang-te,tzb,tzb-n360,dvc-mvbbmjwoukhl2lujh3": 1,
   "all,ios,lang-en,tzb,tzb-n240,dvc-mvbbtteoxegc5hdtzj": 1,
   "all,ios,lang-te,tzb,tzb-p780,dvc-mvbddlfox6nj2hzso1": 1,
-  "all,ios,lang-en,tzb,tzb-n480,dvc-mvbegn5z1wtldpkj7s": 1,
+  "all,ios,lang-en,tzb,tzb-n360,dvc-mvbegn5z1wtldpkj7s": 1,
   "all,android,lang-en,tzb,tzb-n300,dvc-mvbghse0k6bpmkbf5a": 1,
   "all,android,lang-te,tzb,tzb-n240,dvc-mvbh19nkg661riiwch": 1,
   "all,ios,lang-en,tzb,tzb-n480,dvc-mvbhy7fc9i54yoi8xg": 1,
@@ -30591,7 +30602,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mvg2ymtp30zanu1ojs": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvg381zorbdt3g8r79": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvg3f4slnn52qvn055": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mvg3v3x2dc6h35ubn8": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mvg3v3x2dc6h35ubn8": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvg3zmc5dh9e6owfyb": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvg4aj30dcifeg07uu": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvg4hdytie1rhnqlw2": 1,
@@ -30721,7 +30732,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mvj5teg6z7o85wz773": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvj6yvm05nbl816nke": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvj7m7co3s0iv51txk": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mvj7opemj06z6sl2hl": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mvj7opemj06z6sl2hl": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvj8kd3qo5hl28c0qv": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvj8mo68r8umaoqcmd": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mvj8nrmki50sfqyp1v": 1,
@@ -30784,7 +30795,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-mvkscb3wbm02mzg1lq": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvksfncypzcw98kbp7": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mvkt119g0rf0lv9h76": 1,
-  "all,android,lang-te,tzb,tzb-p330,dvc-mvkt75z8x0aty949fd": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-mvkt75z8x0aty949fd": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvktjjmhdx3l05eu1q": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvkussqahuq7flxlnw": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvkw4s32zrsvkwrgqw": 1,
@@ -30910,7 +30921,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mvp80nnnxilj9cpsk": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mvp9a289u44xljgg58": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvp9c62pex33vim077": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mvpa5bgsl5zyh02xdy": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mvpa5bgsl5zyh02xdy": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mvpab52mm3iuvhzm65": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvpaicyzz6ycwicpnj": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mvpal8rdtzoqsi6l4v": 1,
@@ -31306,7 +31317,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mw56i2ay77fgiccdl3": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw56v9h7m41kqfg2ov": 1,
   "all,ios,lang-en,tzb,tzb-n300,dvc-mw57ajlcooitb9xl1q": 1,
-  "all,android,lang-te,tzb,tzb-p330,dvc-mw58drunf8w5ntqr4i": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-mw58drunf8w5ntqr4i": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw58epcw7jgtzgc8j1": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mw58sw0ckineauu56v": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw5adtqw3wyiy409qq": 1,
@@ -31375,7 +31386,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6j6d0ii0y1hm2emw": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mw6j7e2qq2lx43a8yx": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6jaay24b53dpkx3p": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mw6jaf3xhiv29ssul3": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mw6jaf3xhiv29ssul3": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6jdyxd53mntoeuu7": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6jev0s5pqt0a781u": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mw6jf3pbcqzns2l6rp": 1,
@@ -31448,7 +31459,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6m74borzkvjm9p9u": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6m8g8j8oz4wsmtz2": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6m9in6nxjv84zn0j": 1,
-  "all,ios,lang-en,tzb,tzb-p60,dvc-mw6ma0a3llfr2dsc9f": 1,
+  "all,ios,lang-te,tzb,tzb-p60,dvc-mw6ma0a3llfr2dsc9f": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mw6mc3na1of8ctlezm": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6mcxmng3dav896gu": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mw6mfun5zz4971zd99": 1,
@@ -31525,7 +31536,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-mw6o7nmh4e38364umr": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mw6o828tznpt6pmxci": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6o9oen3yt85yg0i5": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mw6o9y89vl76jenwnu": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mw6o9y89vl76jenwnu": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6ob6bhhp1rihlcyt": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6obb0pdy3qqrzqc3": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw6od22falymz45sr1": 1,
@@ -31870,6 +31881,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mw7gv704cxjn85dc0q": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw7gwfeyfgflh6eqbi": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mw7gytwjk4f0zwx57d": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mw7gzl6uoaqa4z62bj": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw7h4i3whtqls9hp5a": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mw7h5l68wdp6yv5639": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw7h7d8spdkvn1me7q": 1,
@@ -32001,6 +32013,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-mw7v8k56damcxunced": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw7vbmqpc1jp0b33co": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw7vd0catm6uxj86d9": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-mw7vkyg9u6hucmsd8i": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mw7vqmvcv3a6lyxhuq": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mw7vvgu161bozx3l1i": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mw7w0r1ja30er0j5xz": 1,
@@ -32424,6 +32437,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mwfpkh7crspy7groo3": 1,
   "all,ios,lang-te,tzb,tzb-n360,dvc-mwfqdrd1tsgmpxzp77": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mwfqejnvqidg2v9sah": 1,
+  "all,ios,lang-te,tzb,tzb-p330,dvc-mwfqm8a0s1mpfcmba4": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwfuf24teuhkbno0sz": 1,
   "all,ios,lang-en,tzb,tzb-p330,dvc-mwfuxzix1xe0eha48k": 1,
   "all,android,lang-en,tzb,tzb-p600,dvc-mwfvddz52rtv28zpkl": 1,
@@ -32454,7 +32468,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mwgi0aybfyi3tuqhe5": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwgja3v3p9i09fcgi5": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mwgk7nkjq1rpgztsex": 1,
-  "all,ios,lang-te,tzb,tzb-n480,dvc-mwgkp8yc0pmvreues0": 1,
+  "all,ios,lang-te,tzb,tzb-n420,dvc-mwgkp8yc0pmvreues0": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwglgpdyyjrvj8yghk": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwglsns6efm3yg87ph": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mwgn2u0eigzq59vfn5": 1,
@@ -32522,6 +32536,7 @@
   "all,ios,lang-te,tzb,tzb-n300,dvc-mwia06h0tlqhecg6gg": 1,
   "all,ios,lang-en,tzb,tzb-n480,dvc-mwia2kj2caaa35q7mh": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwid797x4tj35g59ej": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mwigkc04iugose0htl": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwih74gscn11non9vv": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwihfxwivco1ubnjiz": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwihpkglcxha1wmk30": 1,
@@ -32839,7 +32854,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-mwrz7zvsc2mm9z5v1u": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwrzawmq3snz31pgn9": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mwrzv69kcnhylryt2h": 1,
-  "all,ios,lang-te,tzb,tzb-p240,dvc-mwrzvbysa3e92n2eiq": 1,
+  "all,ios,lang-en,tzb,tzb-p240,dvc-mwrzvbysa3e92n2eiq": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mws0jt5kl1af3c0jia": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mws0ldkam0kf2r04v6": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mws1eo2nramklqkjo4": 1,
@@ -32848,7 +32863,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-mws20puv4515o9ak9s": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mws25zi7auwv5t5ezb": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mws2p9ai3us6md3d3z": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mwsijwyze6epyem190": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mwsijwyze6epyem190": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mwsll1ve7551n0yhto": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwsmqxngcvvvylrni1": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mwsn3jwjx7oka50fwq": 1,
@@ -32856,7 +32871,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-mwss27bzltvljxecdx": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwss3zo0lf6zr0aogv": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwssb6umfxcoymgcc3": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mwstoh9qd2xvk3vea5": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mwstoh9qd2xvk3vea5": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwsttd7xqbkxo5svhi": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwsttp0ky2y8vi03my": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwsu66iohxzqf6vfw6": 1,
@@ -32968,6 +32983,7 @@
   "all,android,lang-en,tzb,tzb-p330,dvc-mww4vlncdvhh1gh89e": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mww4yon188xf45aqck": 1,
   "all,ios,lang-en,tzb,tzb-p330,dvc-mww6qbq1gj4nvpb6mq": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-mww7etcwwrqm2hf76g": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mww8kwh0hme3389k0z": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mww8v26rbi7d9mbzmf": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwwbz51ldvi8l8lros": 1,
@@ -32999,6 +33015,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mwyo02ib3gia3jyqs2": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwyqjv7wrn7hqo8d5t": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwyta6f5ska7zyvq94": 1,
+  "all,ios,lang-te,tzb,tzb-p330,dvc-mwytd2jyilw38v6w78": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwytkxn8au1dcu1j0t": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mwyybw0bltvpe9fz3d": 1,
   "all,ios,lang-te,tzb,tzb-p330,dvc-mwz0ku9u107jz17wad": 1,
@@ -33012,7 +33029,7 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mx030ipaowxo9d20ug": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mx04byiaefjqz3wnmm": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mx06n9fb32id6h1kk0": 1,
-  "all,android,lang-en,tzb,tzb-p330,dvc-mx0dmp8mwtaxuehwc1": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mx0dmp8mwtaxuehwc1": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mx0dp6u3cfzraprjvp": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mx0eccjmsuxyxupimw": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mx0emruu68frpfkgj5": 1,
@@ -33032,11 +33049,17 @@
   "all,android,lang-te,tzb,tzb-p330,dvc-mx1nqbmiu5llc3kzi3": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mx1nqmkyoemkqsrzcd": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mx1p3053o5rdvtf77w": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mx1pkveuuvp8xnb1ll": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-mx1qlth34momswjfpt": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mx1wy3jch1xq354uwc": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mx1xhhmxjq8skwnrlt": 1,
+  "all,android,lang-en,tzb,tzb-p330,dvc-mx1yct0vb1sir54ht8": 1,
   "all,android,lang-en,tzb,tzb-p330,dvc-mx1z8rm2ylfidaeujl": 1,
   "all,android,lang-te,tzb,tzb-p330,dvc-mx22v65b83puqmsk7f": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mx26g9blfp6812axwz": 1,
   "all,ios,lang-en,tzb,tzb-n360,dvc-mx2oi551w6s6o1jw8v": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mx2t48wa0fl96qwx5l": 1,
+  "all,android,lang-te,tzb,tzb-p330,dvc-mx2wum953b5862czac": 1,
   "all,lang-te,tzb-p330": 1
  },
  "topicAnomalies": [
@@ -33199,7 +33222,7 @@
    "b": "n480",
    "c": "IN",
    "tp": "all,ios,lang-te,tzb,tzb-n420",
-   "lastSeen": "2026-11-26T16:41:16.452Z",
+   "lastSeen": "2026-11-30T07:47:59.571Z",
    "topicsSyncedAt": "2026-08-02T05:10:49.861Z"
   },
   {
@@ -34905,9 +34928,9 @@
    }
   },
   "insta": {
-   "total": 127441,
+   "total": 127443,
    "ios": 13487,
-   "android": 113723,
+   "android": 113725,
    "byDay": {
     "2026-07-31": 4,
     "2026-08-01": 19,
@@ -35030,7 +35053,8 @@
     "2026-11-26": 6,
     "2026-11-27": 3,
     "2026-11-28": 3,
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 2
    }
   },
   "investor": {
@@ -35422,8 +35446,8 @@
    }
   },
   "sent-panch-sys": {
-   "total": 707,
-   "ios": 707,
+   "total": 708,
+   "ios": 708,
    "android": 0,
    "byDay": {
     "2026-08-07": 2,
@@ -35535,13 +35559,14 @@
     "2026-11-26": 5,
     "2026-11-27": 14,
     "2026-11-28": 2,
-    "2026-11-29": 7
+    "2026-11-29": 7,
+    "2026-11-30": 1
    }
   },
   "sent-panch-wa": {
-   "total": 3666,
+   "total": 3668,
    "ios": 9,
-   "android": 3657,
+   "android": 3659,
    "byDay": {
     "2026-08-07": 5,
     "2026-08-08": 12,
@@ -35658,7 +35683,7 @@
     "2026-11-27": 13,
     "2026-11-28": 7,
     "2026-11-29": 12,
-    "2026-11-30": 5
+    "2026-11-30": 7
    }
   },
   "sent-story-wa": {
@@ -37092,9 +37117,9 @@
    }
   },
   "sent-wa-sys": {
-   "total": 674,
+   "total": 675,
    "ios": 77,
-   "android": 597,
+   "android": 598,
    "byDay": {
     "2026-08-14": 1,
     "2026-08-15": 7,
@@ -37202,7 +37227,7 @@
     "2026-11-27": 2,
     "2026-11-28": 2,
     "2026-11-29": 6,
-    "2026-11-30": 2
+    "2026-11-30": 3
    }
   },
   "sent-sys-sys": {
@@ -39779,8 +39804,8 @@
    }
   },
   "vapp-diwali-1105": {
-   "total": 1464,
-   "ios": 326,
+   "total": 1465,
+   "ios": 327,
    "android": 1138,
    "byDay": {
     "2026-11-05": 528,
@@ -39807,7 +39832,8 @@
     "2026-11-26": 2,
     "2026-11-27": 3,
     "2026-11-28": 1,
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    }
   },
   "lk-diwali-1105": {
@@ -39937,9 +39963,9 @@
    }
   },
   "vapp-dhana-1106": {
-   "total": 1846,
-   "ios": 469,
-   "android": 1377,
+   "total": 1849,
+   "ios": 471,
+   "android": 1378,
    "byDay": {
     "2026-11-06": 1058,
     "2026-11-07": 236,
@@ -39964,7 +39990,8 @@
     "2026-11-26": 3,
     "2026-11-27": 5,
     "2026-11-28": 5,
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 3
    }
   },
   "ask-dhana-1106": {
@@ -40119,9 +40146,9 @@
    }
   },
   "vapp-diwali-1107": {
-   "total": 1416,
-   "ios": 280,
-   "android": 1136,
+   "total": 1418,
+   "ios": 281,
+   "android": 1137,
    "byDay": {
     "2026-11-07": 526,
     "2026-11-08": 307,
@@ -40146,7 +40173,7 @@
     "2026-11-27": 4,
     "2026-11-28": 2,
     "2026-11-29": 4,
-    "2026-11-30": 2
+    "2026-11-30": 4
    }
   },
   "vmute-diwali-1107": {
@@ -40289,8 +40316,8 @@
    }
   },
   "vapp-lakshmi-1108": {
-   "total": 1693,
-   "ios": 402,
+   "total": 1694,
+   "ios": 403,
    "android": 1291,
    "byDay": {
     "2026-11-07": 1,
@@ -40316,7 +40343,7 @@
     "2026-11-27": 12,
     "2026-11-28": 4,
     "2026-11-29": 7,
-    "2026-11-30": 3
+    "2026-11-30": 4
    }
   },
   "vbtn-lakshmi-1108": {
@@ -40455,9 +40482,9 @@
    }
   },
   "vapp-karthika-1110": {
-   "total": 1590,
+   "total": 1593,
    "ios": 333,
-   "android": 1257,
+   "android": 1260,
    "byDay": {
     "2026-11-10": 758,
     "2026-11-11": 179,
@@ -40479,13 +40506,13 @@
     "2026-11-27": 10,
     "2026-11-28": 8,
     "2026-11-29": 6,
-    "2026-11-30": 5
+    "2026-11-30": 8
    }
   },
   "ask-karthika-1110": {
-   "total": 229,
+   "total": 230,
    "ios": 53,
-   "android": 176,
+   "android": 177,
    "byDay": {
     "2026-11-10": 174,
     "2026-11-11": 21,
@@ -40499,7 +40526,8 @@
     "2026-11-19": 1,
     "2026-11-21": 2,
     "2026-11-23": 2,
-    "2026-11-24": 1
+    "2026-11-24": 1,
+    "2026-11-30": 1
    }
   },
   "lk-karthika-1110": {
@@ -40531,9 +40559,9 @@
    }
   },
   "vfin-karthika-1110": {
-   "total": 322,
+   "total": 323,
    "ios": 77,
-   "android": 245,
+   "android": 246,
    "byDay": {
     "2026-11-10": 193,
     "2026-11-11": 42,
@@ -40551,7 +40579,8 @@
     "2026-11-23": 2,
     "2026-11-24": 4,
     "2026-11-26": 1,
-    "2026-11-27": 2
+    "2026-11-27": 2,
+    "2026-11-30": 1
    }
   },
   "vbtn-karthika-1110": {
@@ -40573,9 +40602,9 @@
    }
   },
   "cm-karthika-1110": {
-   "total": 154,
+   "total": 156,
    "ios": 15,
-   "android": 139,
+   "android": 141,
    "byDay": {
     "2026-11-10": 127,
     "2026-11-11": 13,
@@ -40585,7 +40614,8 @@
     "2026-11-15": 1,
     "2026-11-17": 2,
     "2026-11-19": 1,
-    "2026-11-23": 1
+    "2026-11-23": 1,
+    "2026-11-30": 2
    }
   },
   "vmute-karthika-1110": {
@@ -40652,9 +40682,9 @@
    }
   },
   "vapp-karthika-1111": {
-   "total": 1531,
-   "ios": 365,
-   "android": 1166,
+   "total": 1533,
+   "ios": 366,
+   "android": 1167,
    "byDay": {
     "2026-11-11": 535,
     "2026-11-12": 135,
@@ -40675,7 +40705,7 @@
     "2026-11-27": 12,
     "2026-11-28": 9,
     "2026-11-29": 8,
-    "2026-11-30": 5
+    "2026-11-30": 7
    }
   },
   "lk-karthika-1111": {
@@ -40753,9 +40783,9 @@
    }
   },
   "vfin-karthika-1111": {
-   "total": 274,
+   "total": 275,
    "ios": 58,
-   "android": 216,
+   "android": 217,
    "byDay": {
     "2026-11-11": 112,
     "2026-11-12": 39,
@@ -40774,7 +40804,7 @@
     "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-29": 2,
-    "2026-11-30": 1
+    "2026-11-30": 2
    }
   },
   "vmute-karthika-1111": {
@@ -40857,9 +40887,9 @@
    }
   },
   "vapp-naga-1113": {
-   "total": 1431,
-   "ios": 281,
-   "android": 1150,
+   "total": 1433,
+   "ios": 282,
+   "android": 1151,
    "byDay": {
     "2026-11-12": 34,
     "2026-11-13": 734,
@@ -40879,13 +40909,13 @@
     "2026-11-27": 14,
     "2026-11-28": 10,
     "2026-11-29": 9,
-    "2026-11-30": 2
+    "2026-11-30": 4
    }
   },
   "vfin-naga-1113": {
-   "total": 242,
+   "total": 243,
    "ios": 46,
-   "android": 196,
+   "android": 197,
    "byDay": {
     "2026-11-12": 10,
     "2026-11-13": 186,
@@ -40901,7 +40931,8 @@
     "2026-11-23": 2,
     "2026-11-24": 2,
     "2026-11-25": 3,
-    "2026-11-26": 1
+    "2026-11-26": 1,
+    "2026-11-30": 1
    }
   },
   "ask-naga-1113": {
@@ -41017,9 +41048,9 @@
    }
   },
   "vapp-somavar-1116": {
-   "total": 2017,
-   "ios": 548,
-   "android": 1469,
+   "total": 2019,
+   "ios": 549,
+   "android": 1470,
    "byDay": {
     "2026-11-15": 956,
     "2026-11-16": 358,
@@ -41036,7 +41067,7 @@
     "2026-11-27": 18,
     "2026-11-28": 15,
     "2026-11-29": 9,
-    "2026-11-30": 3
+    "2026-11-30": 5
    }
   },
   "lk-somavar-1116": {
@@ -41198,9 +41229,9 @@
    }
   },
   "vapp-reel-1117": {
-   "total": 1536,
-   "ios": 341,
-   "android": 1195,
+   "total": 1539,
+   "ios": 342,
+   "android": 1197,
    "byDay": {
     "2026-11-17": 691,
     "2026-11-18": 76,
@@ -41215,7 +41246,7 @@
     "2026-11-27": 26,
     "2026-11-28": 21,
     "2026-11-29": 13,
-    "2026-11-30": 6
+    "2026-11-30": 9
    }
   },
   "lk-reel-1117": {
@@ -41391,9 +41422,9 @@
    }
   },
   "vapp-reel-1119": {
-   "total": 1372,
-   "ios": 287,
-   "android": 1085,
+   "total": 1376,
+   "ios": 290,
+   "android": 1086,
    "byDay": {
     "2026-11-19": 513,
     "2026-11-20": 238,
@@ -41406,7 +41437,7 @@
     "2026-11-27": 27,
     "2026-11-28": 26,
     "2026-11-29": 16,
-    "2026-11-30": 5
+    "2026-11-30": 9
    }
   },
   "ask-reel-1119": {
@@ -41465,9 +41496,9 @@
    }
   },
   "vfin-reel-1119": {
-   "total": 197,
+   "total": 198,
    "ios": 27,
-   "android": 170,
+   "android": 171,
    "byDay": {
     "2026-11-19": 106,
     "2026-11-20": 54,
@@ -41478,7 +41509,8 @@
     "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-27": 2,
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 1
    }
   },
   "sent-v-reel-1119-wa": {
@@ -41556,8 +41588,8 @@
    }
   },
   "vapp-reel-1123": {
-   "total": 1638,
-   "ios": 381,
+   "total": 1639,
+   "ios": 382,
    "android": 1257,
    "byDay": {
     "2026-11-23": 1065,
@@ -41567,7 +41599,7 @@
     "2026-11-27": 45,
     "2026-11-28": 38,
     "2026-11-29": 24,
-    "2026-11-30": 9
+    "2026-11-30": 10
    }
   },
   "lk-reel-1123": {
@@ -41817,8 +41849,8 @@
    }
   },
   "pratyu": {
-   "total": 1806,
-   "ios": 435,
+   "total": 1807,
+   "ios": 436,
    "android": 1364,
    "byDay": {
     "2026-09-05": 6,
@@ -41898,7 +41930,8 @@
     "2026-11-25": 2,
     "2026-11-26": 1,
     "2026-11-28": 1,
-    "2026-11-29": 4
+    "2026-11-29": 4,
+    "2026-11-30": 1
    }
   },
   "puja-memory": {
@@ -42023,9 +42056,9 @@
    }
   },
   "sai-naik": {
-   "total": 1478,
+   "total": 1480,
    "ios": 207,
-   "android": 1240,
+   "android": 1242,
    "byDay": {
     "2026-11-06": 66,
     "2026-11-07": 53,
@@ -42051,7 +42084,7 @@
     "2026-11-27": 64,
     "2026-11-28": 41,
     "2026-11-29": 49,
-    "2026-11-30": 4
+    "2026-11-30": 6
    }
   },
   "share-": {
@@ -42422,9 +42455,9 @@
    }
   },
   "share-panch": {
-   "total": 2416,
+   "total": 2429,
    "ios": 468,
-   "android": 1920,
+   "android": 1933,
    "byDay": {
     "2026-07-31": 2,
     "2026-08-01": 1,
@@ -42542,7 +42575,7 @@
     "2026-11-27": 10,
     "2026-11-28": 16,
     "2026-11-29": 11,
-    "2026-11-30": 1
+    "2026-11-30": 14
    }
   },
   "share-panchv": {
@@ -44232,74 +44265,98 @@
    ]
   },
   "creator": {
-   "clicks": 181153,
-   "ios": 26389,
-   "android": 153284,
+   "clicks": 181187,
+   "ios": 26403,
+   "android": 153304,
    "web": 1480,
    "refs": 311,
    "top": [
     {
      "ref": "vapp-reel-1123",
-     "clicks": 1638,
-     "today": 9,
-     "ios": 381,
+     "clicks": 1639,
+     "today": 10,
+     "ios": 382,
      "android": 1257,
      "storeInstalls": null
     },
     {
      "ref": "vapp-reel-1117",
-     "clicks": 1536,
-     "today": 6,
-     "ios": 341,
-     "android": 1195,
-     "storeInstalls": null
-    },
-    {
-     "ref": "vapp-karthika-1110",
-     "clicks": 1590,
-     "today": 5,
-     "ios": 333,
-     "android": 1257,
-     "storeInstalls": null
-    },
-    {
-     "ref": "vapp-karthika-1111",
-     "clicks": 1531,
-     "today": 5,
-     "ios": 365,
-     "android": 1166,
+     "clicks": 1539,
+     "today": 9,
+     "ios": 342,
+     "android": 1197,
      "storeInstalls": null
     },
     {
      "ref": "vapp-reel-1119",
-     "clicks": 1372,
-     "today": 5,
-     "ios": 287,
-     "android": 1085,
+     "clicks": 1376,
+     "today": 9,
+     "ios": 290,
+     "android": 1086,
+     "storeInstalls": null
+    },
+    {
+     "ref": "vapp-karthika-1110",
+     "clicks": 1593,
+     "today": 8,
+     "ios": 333,
+     "android": 1260,
+     "storeInstalls": null
+    },
+    {
+     "ref": "vapp-karthika-1111",
+     "clicks": 1533,
+     "today": 7,
+     "ios": 366,
+     "android": 1167,
      "storeInstalls": null
     },
     {
      "ref": "sai-naik",
-     "clicks": 1478,
-     "today": 4,
+     "clicks": 1480,
+     "today": 6,
      "ios": 207,
-     "android": 1240,
+     "android": 1242,
      "storeInstalls": null
     },
     {
      "ref": "vapp-somavar-1116",
-     "clicks": 2017,
-     "today": 3,
-     "ios": 548,
-     "android": 1469,
+     "clicks": 2019,
+     "today": 5,
+     "ios": 549,
+     "android": 1470,
      "storeInstalls": null
     },
     {
      "ref": "vapp-lakshmi-1108",
-     "clicks": 1693,
-     "today": 3,
-     "ios": 402,
+     "clicks": 1694,
+     "today": 4,
+     "ios": 403,
      "android": 1291,
+     "storeInstalls": null
+    },
+    {
+     "ref": "vapp-naga-1113",
+     "clicks": 1433,
+     "today": 4,
+     "ios": 282,
+     "android": 1151,
+     "storeInstalls": null
+    },
+    {
+     "ref": "vapp-diwali-1107",
+     "clicks": 1418,
+     "today": 4,
+     "ios": 281,
+     "android": 1137,
+     "storeInstalls": null
+    },
+    {
+     "ref": "vapp-dhana-1106",
+     "clicks": 1849,
+     "today": 3,
+     "ios": 471,
+     "android": 1378,
      "storeInstalls": null
     },
     {
@@ -44308,30 +44365,6 @@
      "today": 3,
      "ios": 103,
      "android": 344,
-     "storeInstalls": null
-    },
-    {
-     "ref": "vapp-naga-1113",
-     "clicks": 1431,
-     "today": 2,
-     "ios": 281,
-     "android": 1150,
-     "storeInstalls": null
-    },
-    {
-     "ref": "vapp-diwali-1107",
-     "clicks": 1416,
-     "today": 2,
-     "ios": 280,
-     "android": 1136,
-     "storeInstalls": null
-    },
-    {
-     "ref": "vapp-krishna-1028",
-     "clicks": 1334,
-     "today": 2,
-     "ios": 261,
-     "android": 1073,
      "storeInstalls": null
     }
    ]
@@ -44354,18 +44387,18 @@
    ]
   },
   "campaign": {
-   "clicks": 127952,
+   "clicks": 127954,
    "ios": 13667,
-   "android": 114016,
+   "android": 114018,
    "web": 269,
    "refs": 2,
    "top": [
     {
      "ref": "insta",
-     "clicks": 127441,
-     "today": 0,
+     "clicks": 127443,
+     "today": 2,
      "ios": 13487,
-     "android": 113723,
+     "android": 113725,
      "storeInstalls": null
     },
     {
@@ -44379,12 +44412,20 @@
    ]
   },
   "share": {
-   "clicks": 27300,
-   "ios": 3578,
-   "android": 23494,
+   "clicks": 27317,
+   "ios": 3579,
+   "android": 23510,
    "web": 228,
    "refs": 139,
    "top": [
+    {
+     "ref": "share-panch",
+     "clicks": 2429,
+     "today": 14,
+     "ios": 468,
+     "android": 1933,
+     "storeInstalls": null
+    },
     {
      "ref": "sent-gita-wa",
      "clicks": 3188,
@@ -44395,26 +44436,18 @@
     },
     {
      "ref": "sent-panch-wa",
-     "clicks": 3666,
-     "today": 5,
+     "clicks": 3668,
+     "today": 7,
      "ios": 9,
-     "android": 3657,
+     "android": 3659,
      "storeInstalls": null
     },
     {
      "ref": "sent-wa-sys",
-     "clicks": 674,
-     "today": 2,
+     "clicks": 675,
+     "today": 3,
      "ios": 77,
-     "android": 597,
-     "storeInstalls": null
-    },
-    {
-     "ref": "share-panch",
-     "clicks": 2416,
-     "today": 1,
-     "ios": 468,
-     "android": 1920,
+     "android": 598,
      "storeInstalls": null
     },
     {
@@ -44431,6 +44464,14 @@
      "today": 1,
      "ios": 108,
      "android": 493,
+     "storeInstalls": null
+    },
+    {
+     "ref": "sent-panch-sys",
+     "clicks": 708,
+     "today": 1,
+     "ios": 708,
+     "android": 0,
      "storeInstalls": null
     },
     {
@@ -44472,23 +44513,15 @@
      "ios": 2,
      "android": 1875,
      "storeInstalls": null
-    },
-    {
-     "ref": "sent-story-wa",
-     "clicks": 1252,
-     "today": 0,
-     "ios": 1,
-     "android": 1251,
-     "storeInstalls": null
     }
    ]
   }
  },
- "inboundClicks": 331874,
- "outboundShares": 27300,
+ "inboundClicks": 331910,
+ "outboundShares": 27317,
  "homeUseMeta": {
-  "rowsToday": 2258,
-  "viewersToday": 1018,
+  "rowsToday": 3883,
+  "viewersToday": 1847,
   "rejects": 0,
   "lastTs": 1795996800000
  },
@@ -44590,7 +44623,7 @@
    "reminderUsers": 190
   },
   "deepavali-lakshmi": {
-   "reached": 2560,
+   "reached": 2561,
    "voted": 0,
    "votes": {
     "f1": 0,
@@ -44617,12 +44650,12 @@
    "itemsChecked": 3447,
    "kathaReaders": 0,
    "vidhanamViewers": 1587,
-   "stationVisitors": 1448,
+   "stationVisitors": 1449,
    "sharers": 19,
    "reminderUsers": 28
   },
   "karthika-okkapoota": {
-   "reached": 5250,
+   "reached": 5266,
    "voted": 0,
    "votes": {
     "f1": 0,
@@ -44649,7 +44682,7 @@
    "itemsChecked": 1133,
    "kathaReaders": 0,
    "vidhanamViewers": 0,
-   "stationVisitors": 3694,
+   "stationVisitors": 3701,
    "sharers": 21,
    "reminderUsers": 0
   },
@@ -44686,7 +44719,7 @@
    "reminderUsers": 19
   },
   "nitya-puja": {
-   "reached": 8703,
+   "reached": 8711,
    "voted": 0,
    "votes": {
     "f1": 0,
@@ -44709,16 +44742,16 @@
     "f4": 0,
     "nd": 0
    },
-   "checklistUsers": 375,
-   "itemsChecked": 3786,
+   "checklistUsers": 376,
+   "itemsChecked": 3788,
    "kathaReaders": 0,
    "vidhanamViewers": 0,
-   "stationVisitors": 5716,
+   "stationVisitors": 5723,
    "sharers": 48,
    "reminderUsers": 0
   },
   "sharannavaratri": {
-   "reached": 7675,
+   "reached": 7676,
    "voted": 0,
    "votes": {
     "f1": 0,
@@ -44975,50 +45008,50 @@
   }
  },
  "brandCollab": {
-  "reach": 38031,
-  "reachIndia": 33318,
-  "reachNri": 4713,
-  "impressions": 808525,
-  "clicks": 7703,
-  "outbound": 7347,
+  "reach": 38040,
+  "reachIndia": 33326,
+  "reachNri": 4714,
+  "impressions": 809729,
+  "clicks": 7706,
+  "outbound": 7350,
   "byPlacement": {
    "puja_preparation": {
-    "reach": 18774,
-    "reachIndia": 16199,
-    "reachNri": 2575,
-    "impressions": 52293,
+    "reach": 18776,
+    "reachIndia": 16200,
+    "reachNri": 2576,
+    "impressions": 52302,
     "clicks": 1959,
     "outbound": 1952,
     "ctr": 3.7,
     "ctrByReach": 10.4
    },
    "featured_discovery": {
-    "reach": 21032,
-    "reachIndia": 18251,
+    "reach": 21038,
+    "reachIndia": 18257,
     "reachNri": 2781,
-    "impressions": 68581,
-    "clicks": 368,
-    "outbound": 363,
+    "impressions": 68660,
+    "clicks": 369,
+    "outbound": 364,
     "ctr": 0.5,
-    "ctrByReach": 1.7
+    "ctrByReach": 1.8
    },
    "festival_detail": {
-    "reach": 10002,
-    "reachIndia": 8602,
+    "reach": 10006,
+    "reachIndia": 8606,
     "reachNri": 1400,
-    "impressions": 17251,
+    "impressions": 17268,
     "clicks": 326,
     "outbound": 324,
     "ctr": 1.9,
     "ctrByReach": 3.3
    },
    "home_daily": {
-    "reach": 38004,
-    "reachIndia": 33295,
-    "reachNri": 4709,
-    "impressions": 654646,
-    "clicks": 4532,
-    "outbound": 4361,
+    "reach": 38013,
+    "reachIndia": 33303,
+    "reachNri": 4710,
+    "impressions": 655739,
+    "clicks": 4534,
+    "outbound": 4363,
     "ctr": 0.7,
     "ctrByReach": 11.9
    },
@@ -45043,10 +45076,10 @@
     "ctrByReach": 8.7
    },
    "puja_complete": {
-    "reach": 2801,
-    "reachIndia": 2480,
-    "reachNri": 321,
-    "impressions": 7297,
+    "reach": 2803,
+    "reachIndia": 2481,
+    "reachNri": 322,
+    "impressions": 7303,
     "clicks": 37,
     "outbound": 39,
     "ctr": 0.5,
@@ -45071,20 +45104,20 @@
   "beta": {
    "ready": true,
    "window": "14d",
-   "answered": 5066,
+   "answered": 4997,
    "efWrong": 0,
    "wrongRate": 0.1,
-   "efRate": 54,
+   "efRate": 55,
    "verdict": "READY — two clean weeks. Remove the BETA tag."
   },
   "topQuestions": [
    {
     "intent": "AI_TAIL",
     "cat": "Other",
-    "users": 5359,
-    "n": 28101,
-    "variants": 17291,
-    "ok": 28101,
+    "users": 5364,
+    "n": 28169,
+    "variants": 17339,
+    "ok": 28169,
     "fbP": 208,
     "fbN": 6,
     "wrong": 30,
@@ -45109,10 +45142,10 @@
    {
     "intent": "GITA_ANGER",
     "cat": "Gita",
-    "users": 1610,
-    "n": 1917,
+    "users": 1612,
+    "n": 1919,
     "variants": 3,
-    "ok": 1917,
+    "ok": 1919,
     "fbP": 24,
     "fbN": 0,
     "wrong": 0,
@@ -45317,6 +45350,20 @@
     "status": "ANSWERED_AUTOMATICALLY"
    },
    {
+    "intent": "DAY_SHAPE",
+    "cat": "Good day",
+    "users": 10,
+    "n": 21,
+    "variants": 16,
+    "ok": 21,
+    "fbP": 0,
+    "fbN": 0,
+    "wrong": 0,
+    "sen": false,
+    "example": "good days ?",
+    "status": "ANSWERED_AUTOMATICALLY"
+   },
+   {
     "intent": "CHART_DASHA",
     "cat": "Other",
     "users": 12,
@@ -45328,20 +45375,6 @@
     "wrong": 0,
     "sen": false,
     "example": "ఈ జాతకంలో ఇప్పుడు ఏ దశ నడుస్తోంది?",
-    "status": "ANSWERED_AUTOMATICALLY"
-   },
-   {
-    "intent": "DAY_SHAPE",
-    "cat": "Good day",
-    "users": 9,
-    "n": 20,
-    "variants": 15,
-    "ok": 20,
-    "fbP": 0,
-    "fbN": 0,
-    "wrong": 0,
-    "sen": false,
-    "example": "good days ?",
     "status": "ANSWERED_AUTOMATICALLY"
    },
    {
@@ -45503,9 +45536,9 @@
    "NEEDS_PP_REVIEW": [
     {
      "intent": "AI_TAIL",
-     "users": 5359,
+     "users": 5364,
      "sen": true,
-     "prio": 13.73
+     "prio": 13.71
     },
     {
      "intent": "WHEN_BRAHMA",
@@ -45537,9 +45570,9 @@
    "POSSIBLE_WRONG_ANSWER": [
     {
      "intent": "AI_TAIL",
-     "users": 5359,
+     "users": 5364,
      "wrong": 30,
-     "prio": 13.73
+     "prio": 13.71
     },
     {
      "intent": "PERSONALISED_MUHURTHAM",
@@ -45807,10 +45840,10 @@
    {
     "intent": "AI_TAIL",
     "cat": "Other",
-    "users": 5359,
-    "n": 28101,
-    "variants": 17291,
-    "ok": 28101,
+    "users": 5364,
+    "n": 28169,
+    "variants": 17339,
+    "ok": 28169,
     "fbP": 208,
     "fbN": 6,
     "wrong": 30,
@@ -45888,30 +45921,30 @@
    "conversion": null
   },
   "cost30": {
-   "aiCalls": 11143,
-   "tokensIn": 6803500,
-   "tokensOut": 3093454,
-   "costUsd": 9.7747,
+   "aiCalls": 11165,
+   "tokensIn": 6816900,
+   "tokensOut": 3105523,
+   "costUsd": 9.8089,
    "perUser": 0.0031,
    "perAnswer": 0.0008
   },
   "today": {
-   "users": 93,
-   "questions": 247,
-   "conversations": 143,
-   "qPerUser": 2.7,
-   "convosPerUser": 1.5,
-   "qPerConversation": 1.7,
-   "answered": 235,
-   "answerRate": 95,
+   "users": 103,
+   "questions": 289,
+   "conversations": 164,
+   "qPerUser": 2.8,
+   "convosPerUser": 1.6,
+   "qPerConversation": 1.8,
+   "answered": 277,
+   "answerRate": 96,
    "clarify": 0,
    "rekha": 0,
    "rekhaRate": 0,
    "noModel": 2,
    "offscope": 3,
    "premium": 7,
-   "engineFacted": 121,
-   "efRate": 51,
+   "engineFacted": 161,
+   "efRate": 58,
    "wrong": 0,
    "wrongRate": 0,
    "efWrong": 0,
@@ -45919,31 +45952,31 @@
    "fbN": 0,
    "fbRate": 0,
    "posRate": 100,
-   "aiCalls": 206,
-   "tokensIn": 125777,
-   "tokensOut": 58323,
-   "costUsd": 0.1835,
+   "aiCalls": 251,
+   "tokensIn": 153249,
+   "tokensOut": 77750,
+   "costUsd": 0.2403,
    "wrongFlags": 0,
    "fufails": 0,
-   "chipTaps": 5
+   "chipTaps": 4
   },
   "d7": {
-   "users": 750,
-   "questions": 2609,
-   "conversations": 1353,
+   "users": 743,
+   "questions": 2580,
+   "conversations": 1327,
    "qPerUser": 3.5,
    "convosPerUser": 1.8,
    "qPerConversation": 1.9,
-   "answered": 1752,
-   "answerRate": 67,
+   "answered": 1807,
+   "answerRate": 70,
    "clarify": 4,
    "rekha": 0,
    "rekhaRate": 0,
-   "noModel": 784,
+   "noModel": 701,
    "offscope": 14,
-   "premium": 55,
-   "engineFacted": 1113,
-   "efRate": 64,
+   "premium": 54,
+   "engineFacted": 1124,
+   "efRate": 62,
    "wrong": 0,
    "wrongRate": 0,
    "efWrong": 0,
@@ -45951,45 +45984,45 @@
    "fbN": 0,
    "fbRate": 2,
    "posRate": 100,
-   "aiCalls": 1472,
-   "tokensIn": 899492,
-   "tokensOut": 419666,
-   "costUsd": 1.319,
+   "aiCalls": 1540,
+   "tokensIn": 941057,
+   "tokensOut": 444878,
+   "costUsd": 1.3945,
    "wrongFlags": 0,
-   "fufails": 15,
-   "chipTaps": 291
+   "fufails": 13,
+   "chipTaps": 272
   },
   "d30": {
-   "users": 3136,
-   "questions": 14347,
+   "users": 3137,
+   "questions": 14358,
    "conversations": 7288,
    "qPerUser": 4.6,
    "convosPerUser": 2.3,
    "qPerConversation": 2,
-   "answered": 12744,
+   "answered": 12758,
    "answerRate": 89,
    "clarify": 25,
    "rekha": 12,
    "rekhaRate": 0,
    "noModel": 1130,
    "offscope": 109,
-   "premium": 327,
-   "engineFacted": 6707,
+   "premium": 324,
+   "engineFacted": 6726,
    "efRate": 53,
    "wrong": 13,
    "wrongRate": 0.1,
    "efWrong": 4,
-   "fbP": 126,
+   "fbP": 125,
    "fbN": 4,
    "fbRate": 1,
    "posRate": 97,
-   "aiCalls": 11143,
-   "tokensIn": 6803500,
-   "tokensOut": 3093454,
-   "costUsd": 9.7747,
+   "aiCalls": 11165,
+   "tokensIn": 6816900,
+   "tokensOut": 3105523,
+   "costUsd": 9.8089,
    "wrongFlags": 9,
    "fufails": 31,
-   "chipTaps": 673
+   "chipTaps": 668
   },
   "byDay": {
    "2026-08-27": {
@@ -46658,21 +46691,21 @@
     "cost": 0.2068
    },
    "2026-11-30": {
-    "q": 51,
-    "users": 26,
-    "convos": 36,
-    "ai": 40,
-    "cost": 0.0406
+    "q": 123,
+    "users": 51,
+    "convos": 71,
+    "ai": 108,
+    "cost": 0.1161
    }
   },
   "intents": [
    {
     "intent": "AI_TAIL",
     "cat": "Other",
-    "users": 5359,
-    "n": 28101,
-    "variants": 17291,
-    "ok": 28101,
+    "users": 5364,
+    "n": 28169,
+    "variants": 17339,
+    "ok": 28169,
     "fbP": 208,
     "fbN": 6,
     "wrong": 30,
@@ -46695,10 +46728,10 @@
    {
     "intent": "GITA_ANGER",
     "cat": "Gita",
-    "users": 1610,
-    "n": 1917,
+    "users": 1612,
+    "n": 1919,
     "variants": 3,
-    "ok": 1917,
+    "ok": 1919,
     "fbP": 24,
     "fbN": 0,
     "wrong": 0,
@@ -46914,6 +46947,19 @@
     "example": "How is our compatibility? Explain the points."
    },
    {
+    "intent": "DAY_SHAPE",
+    "cat": "Good day",
+    "users": 10,
+    "n": 21,
+    "variants": 16,
+    "ok": 21,
+    "fbP": 0,
+    "fbN": 0,
+    "wrong": 0,
+    "sen": false,
+    "example": "good days ?"
+   },
+   {
     "intent": "CHART_DASHA",
     "cat": "Other",
     "users": 12,
@@ -46925,19 +46971,6 @@
     "wrong": 0,
     "sen": false,
     "example": "ఈ జాతకంలో ఇప్పుడు ఏ దశ నడుస్తోంది?"
-   },
-   {
-    "intent": "DAY_SHAPE",
-    "cat": "Good day",
-    "users": 9,
-    "n": 20,
-    "variants": 15,
-    "ok": 20,
-    "fbP": 0,
-    "fbN": 0,
-    "wrong": 0,
-    "sen": false,
-    "example": "good days ?"
    },
    {
     "intent": "FESTIVAL_TIMING_vinayakaChavithi",
@@ -47801,11 +47834,11 @@
    "festivals": 13
   },
   "srcMix": {
-   "ai": 28129,
-   "gita": 1930,
+   "ai": 28197,
+   "gita": 1933,
    "knowledge": 1989,
    "premium": 1205,
-   "engine": 6312,
+   "engine": 6313,
    "fallback": 1723
   },
   "followup": {
@@ -48187,56 +48220,56 @@
   }
  },
  "pujaWish": {
-  "voters": 4995,
-  "votes": 29938,
-  "votesIndia": 25551,
-  "votesNri": 4387,
+  "voters": 5002,
+  "votes": 29986,
+  "votesIndia": 25597,
+  "votesNri": 4389,
   "byPuja": {
    "nitya-puja": 1566,
-   "karthika-pournami": 1520,
+   "karthika-pournami": 1521,
    "deepavali": 1289,
    "sharad-navaratri": 1000,
    "vijayadashami": 991,
-   "ugadi": 975,
-   "nagula-chavithi": 964,
-   "maha-shivaratri": 959,
-   "sri-rama-navami": 905,
-   "subramanya-shashti": 836,
-   "ratha-saptami": 832,
-   "deity-ganapathi": 815,
-   "sankranti": 812,
-   "kedareswara-vratham": 791,
-   "hanuman-jayanti": 769,
-   "deity-shiva": 723,
-   "polala-amavasya": 708,
-   "ksheerabdi-dwadashi": 708,
-   "sapta-shanivara-vratham": 692,
-   "deity-venkateswara": 689,
-   "deity-lakshmi": 647,
-   "guru-pournami": 645,
-   "deity-devi": 637,
-   "akshaya-tritiya": 626,
-   "deity-hanuman": 556,
-   "satyanarayana-vratham": 537,
-   "varahi-navaratri": 524,
+   "ugadi": 976,
+   "nagula-chavithi": 965,
+   "maha-shivaratri": 961,
+   "sri-rama-navami": 906,
+   "subramanya-shashti": 838,
+   "ratha-saptami": 833,
+   "deity-ganapathi": 816,
+   "sankranti": 813,
+   "kedareswara-vratham": 793,
+   "hanuman-jayanti": 770,
+   "deity-shiva": 724,
+   "polala-amavasya": 709,
+   "ksheerabdi-dwadashi": 709,
+   "sapta-shanivara-vratham": 694,
+   "deity-venkateswara": 691,
+   "deity-lakshmi": 648,
+   "guru-pournami": 646,
+   "deity-devi": 638,
+   "akshaya-tritiya": 627,
+   "deity-hanuman": 557,
+   "satyanarayana-vratham": 540,
+   "varahi-navaratri": 526,
    "dhanatrayodashi": 519,
-   "deity-vishnu": 509,
-   "naga-panchami": 498,
-   "deity-subramanya": 487,
+   "deity-vishnu": 510,
+   "naga-panchami": 499,
+   "deity-subramanya": 488,
    "vinayaka-chavithi": 477,
-   "sankashtahara-chaturthi": 451,
-   "deity-krishna": 446,
-   "deity-surya": 429,
-   "deity-rama": 426,
-   "shyamala-navaratri": 397,
+   "sankashtahara-chaturthi": 452,
+   "deity-krishna": 447,
+   "deity-surya": 430,
+   "deity-rama": 427,
+   "shyamala-navaratri": 399,
    "deity-sai-baba": 389,
-   "ekadashi": 383,
-   "chaitra-navaratri": 371,
-   "ananta-padmanabha-vratham": 365,
-   "pournami": 322,
-   "masa-shivaratri": 272,
-   "ramadevuni-puja": 232,
-   "pradosham": 204,
+   "ekadashi": 384,
+   "chaitra-navaratri": 373,
+   "ananta-padmanabha-vratham": 366,
+   "pournami": 323,
+   "masa-shivaratri": 273,
+   "ramadevuni-puja": 233,
+   "pradosham": 205,
    "varalakshmi-vratham": 26,
    "krishnashtami": 17,
    "karthika-masam": 2
@@ -48245,48 +48278,48 @@
    "vinayaka-chavithi": 404,
    "vijayadashami": 846,
    "deepavali": 1088,
-   "sankranti": 672,
-   "karthika-pournami": 1300,
-   "maha-shivaratri": 796,
-   "ugadi": 803,
-   "sri-rama-navami": 747,
-   "deity-ganapathi": 708,
+   "sankranti": 673,
+   "karthika-pournami": 1301,
+   "maha-shivaratri": 798,
+   "ugadi": 804,
+   "sri-rama-navami": 748,
+   "deity-ganapathi": 709,
    "nitya-puja": 1379,
-   "polala-amavasya": 631,
+   "polala-amavasya": 632,
    "sharad-navaratri": 875,
    "dhanatrayodashi": 428,
-   "nagula-chavithi": 847,
-   "ksheerabdi-dwadashi": 619,
-   "subramanya-shashti": 718,
-   "ratha-saptami": 712,
-   "varahi-navaratri": 442,
-   "guru-pournami": 537,
-   "deity-shiva": 632,
-   "deity-vishnu": 443,
-   "deity-lakshmi": 560,
-   "deity-devi": 557,
-   "deity-rama": 367,
-   "deity-krishna": 388,
-   "deity-hanuman": 469,
-   "deity-subramanya": 420,
-   "deity-surya": 368,
-   "deity-venkateswara": 597,
+   "nagula-chavithi": 848,
+   "ksheerabdi-dwadashi": 620,
+   "subramanya-shashti": 720,
+   "ratha-saptami": 713,
+   "varahi-navaratri": 444,
+   "guru-pournami": 538,
+   "deity-shiva": 633,
+   "deity-vishnu": 444,
+   "deity-lakshmi": 561,
+   "deity-devi": 558,
+   "deity-rama": 368,
+   "deity-krishna": 389,
+   "deity-hanuman": 470,
+   "deity-subramanya": 421,
+   "deity-surya": 369,
+   "deity-venkateswara": 599,
    "deity-sai-baba": 330,
-   "kedareswara-vratham": 696,
-   "hanuman-jayanti": 630,
-   "akshaya-tritiya": 535,
-   "chaitra-navaratri": 311,
-   "sapta-shanivara-vratham": 592,
-   "satyanarayana-vratham": 427,
-   "ekadashi": 314,
-   "sankashtahara-chaturthi": 382,
-   "naga-panchami": 422,
-   "ananta-padmanabha-vratham": 316,
-   "shyamala-navaratri": 333,
-   "masa-shivaratri": 223,
-   "pradosham": 180,
-   "ramadevuni-puja": 202,
-   "pournami": 272,
+   "kedareswara-vratham": 698,
+   "hanuman-jayanti": 631,
+   "akshaya-tritiya": 536,
+   "chaitra-navaratri": 313,
+   "sapta-shanivara-vratham": 593,
+   "satyanarayana-vratham": 429,
+   "ekadashi": 315,
+   "sankashtahara-chaturthi": 383,
+   "naga-panchami": 423,
+   "ananta-padmanabha-vratham": 317,
+   "shyamala-navaratri": 335,
+   "masa-shivaratri": 224,
+   "pradosham": 181,
+   "ramadevuni-puja": 203,
+   "pournami": 273,
    "varalakshmi-vratham": 23,
    "krishnashtami": 8,
    "karthika-masam": 2
@@ -48329,8 +48362,8 @@
    "ananta-padmanabha-vratham": 49,
    "deity-rama": 59,
    "deity-krishna": 58,
-   "sapta-shanivara-vratham": 100,
-   "satyanarayana-vratham": 110,
+   "sapta-shanivara-vratham": 101,
+   "satyanarayana-vratham": 111,
    "masa-shivaratri": 49,
    "sankashtahara-chaturthi": 69,
    "ekadashi": 69,
@@ -49144,26 +49177,26 @@
   ]
  },
  "story": {
-  "seen": 26755,
+  "seen": 26756,
   "railSeen": 25742,
   "railImpressions": 175885,
-  "reach": 12886,
-  "opens": 80565,
+  "reach": 12890,
+  "opens": 80604,
   "bySource": {
    "rail": 4238,
    "push": 7554,
-   "next": 2924,
-   "library": 4253,
-   "other": 4016,
+   "next": 2929,
+   "library": 4255,
+   "other": 4024,
    "link": 26,
    "v": 1
   },
   "opensBySource": {
    "rail": 10662,
-   "push": 31643,
-   "next": 15638,
-   "library": 14302,
-   "other": 8248,
+   "push": 31646,
+   "next": 15652,
+   "library": 14314,
+   "other": 8258,
    "link": 67,
    "v": 5
   },
@@ -49174,46 +49207,46 @@
   "shares": 2596,
   "stuckUsers": 591,
   "stuckEvents": 1070,
-  "openedToday": 93,
+  "openedToday": 106,
   "dailyHabit": 3822,
   "railToOpenPct": 50.1,
   "india": {
-   "reach": 11172,
-   "opens": 71651,
+   "reach": 11176,
+   "opens": 71689,
    "pushOpeners": 6396
   },
   "nri": {
    "reach": 1714,
-   "opens": 8914,
+   "opens": 8915,
    "pushOpeners": 1158
   },
   "pushOpeners": 7554,
-  "pushOpens": 31643,
+  "pushOpens": 31646,
   "lastCards": {
    "m-2026-11-23-1119": 934,
-   "m-2026-11-15-0821": 652,
-   "m-2026-11-17-0514": 518,
-   "m-2026-11-08-0748": 482,
-   "m-2026-11-19-0758": 479,
-   "m-2026-11-06-0616": 434,
+   "m-2026-11-15-0821": 653,
+   "m-2026-11-17-0514": 519,
+   "m-2026-11-19-0758": 482,
+   "m-2026-11-08-0748": 481,
+   "m-2026-11-06-0616": 436,
    "m-2026-11-12-1948": 393,
-   "m-2026-11-11-0638": 371,
-   "m-2026-11-07-0745": 344,
-   "m-2026-11-10-0633": 340,
+   "m-2026-11-11-0638": 372,
+   "m-2026-11-10-0633": 343,
+   "m-2026-11-07-0745": 343,
    "a-2026-11-20-ekadashi": 320,
    "m-2026-09-13-1114": 318,
-   "m-2026-11-05-0737": 311,
+   "m-2026-11-05-0737": 310,
    "m-2026-11-10-1301": 279,
    "m-2026-10-20-0118": 262,
    "m-2026-10-28-0405": 259,
-   "a-2026-11-28-sankashti": 217,
-   "m-2026-10-12-0329": 200,
+   "a-2026-11-28-sankashti": 215,
+   "m-2026-10-12-0329": 199,
    "m-2026-10-18-2227": 195,
    "m-2026-09-01-0341": 190
   }
  },
  "ios": {
-  "updated": "2026-11-30T04:10:28.758Z",
+  "updated": "2026-11-30T08:37:07.248Z",
   "lag": "Apple delivers ~24-48h behind — 'latest' is the newest reported day, not today",
   "days": {
    "2026-10-30": {
@@ -49801,7 +49834,7 @@
   ]
  },
  "android": {
-  "updated": "2026-11-30T04:10:29.451Z",
+  "updated": "2026-11-30T08:37:07.879Z",
   "days": {
    "2026-10-27": 31,
    "2026-10-28": 34,
@@ -50098,15 +50131,15 @@
     "flagAtFreeze": 0
    },
    "day0": "2026-10-27T18:36:27.191Z",
-   "daysSinceFreeze": 33.4,
-   "daysSinceDay0": 33.4,
+   "daysSinceFreeze": 33.6,
+   "daysSinceDay0": 33.6,
    "activation": {
     "at": "2026-10-28T06:57:13.598Z",
     "flagValue": 50,
     "verified": true,
-    "exposureDays": 32.9,
+    "exposureDays": 33.1,
     "interruptions": {
-     "runs": 176,
+     "runs": 177,
      "firstAt": "2026-11-02T12:44:17.812Z"
     }
    },
@@ -50139,22 +50172,22 @@
     },
     "live": {
      "control": {
-      "active7": 3795,
+      "active7": 3772,
       "n": 12136,
-      "pct": 31.27
+      "pct": 31.08
      },
      "treatment": {
-      "active7": 3887,
+      "active7": 3880,
       "n": 12420,
-      "pct": 31.3
+      "pct": 31.24
      },
-     "diffPp": 0.03,
+     "diffPp": 0.16,
      "ci95Pp": [
-      -1.13,
-      1.19
+      -1,
+      1.32
      ],
-     "z": 0.043,
-     "pTwoSided": 0.9654
+     "z": 0.269,
+     "pTwoSided": 0.7881
     },
     "mdePp": 1.68
    },
@@ -50195,13 +50228,13 @@
      "n": 12136,
      "docsPresent": 12136,
      "docsMissing": 0,
-     "active1": 1040,
-     "active7": 3795,
-     "active30": 7025,
-     "pctActive7": 31.27,
+     "active1": 1135,
+     "active7": 3772,
+     "active30": 7014,
+     "pctActive7": 31.08,
      "np": {
-      "g": 7364,
-      "d": 4516,
+      "g": 7363,
+      "d": 4517,
       "u": 252,
       "unknown": 4
      },
@@ -50217,7 +50250,7 @@
       },
       "1.4.x": {
        "n": 12130,
-       "active7": 3795
+       "active7": 3772
       },
       "other": {
        "n": 0,
@@ -50226,51 +50259,51 @@
      },
      "ni": {
       "reporting": 7513,
-      "starts": 2348,
-      "simple": 1663,
+      "starts": 2352,
+      "simple": 1667,
       "detailed": 685,
-      "finished": 802,
+      "finished": 804,
       "lamps30ge3": 19,
       "lamps30ge7": 4
      },
      "ad": {
-      "present": 9748,
-      "missing": 2388,
-      "fullThisWeek": 9733,
-      "fullBothWeeks": 9712,
-      "regularsThisWeek": 1193,
-      "regularsLastWeek": 1411,
-      "stillRegular": 742,
-      "stillSeen": 1210,
-      "pctRegularsOfFull": 12.26
+      "present": 9752,
+      "missing": 2384,
+      "fullThisWeek": 9737,
+      "fullBothWeeks": 9716,
+      "regularsThisWeek": 1195,
+      "regularsLastWeek": 1412,
+      "stillRegular": 743,
+      "stillSeen": 1211,
+      "pctRegularsOfFull": 12.27
      },
      "storyStuck": 276,
      "askNoModel": 348,
      "story": {
       "docs": 9535,
-      "opened": 2618,
-      "pctOpened": 21.57,
-      "op": 35198,
-      "dn": 13991,
-      "dOp": 12258,
-      "dDn": 5075
+      "opened": 2622,
+      "pctOpened": 21.61,
+      "op": 35215,
+      "dn": 13999,
+      "dOp": 12275,
+      "dDn": 5083
      },
      "puja": {
       "docs": 9297,
-      "touched": 3354,
-      "pctTouched": 27.64,
-      "sn": 74341,
-      "dSn": 12622
+      "touched": 3356,
+      "pctTouched": 27.65,
+      "sn": 74362,
+      "dSn": 12643
      }
     },
     "treatment": {
      "n": 12420,
      "docsPresent": 12420,
      "docsMissing": 0,
-     "active1": 1062,
-     "active7": 3887,
-     "active30": 7114,
-     "pctActive7": 31.3,
+     "active1": 1103,
+     "active7": 3880,
+     "active30": 7105,
+     "pctActive7": 31.24,
      "np": {
       "g": 7543,
       "d": 4607,
@@ -50289,7 +50322,7 @@
       },
       "1.4.x": {
        "n": 12407,
-       "active7": 3887
+       "active7": 3880
       },
       "other": {
        "n": 0,
@@ -50298,10 +50331,10 @@
      },
      "ni": {
       "reporting": 7618,
-      "starts": 2367,
-      "simple": 1623,
-      "detailed": 744,
-      "finished": 804,
+      "starts": 2369,
+      "simple": 1624,
+      "detailed": 745,
+      "finished": 805,
       "lamps30ge3": 21,
       "lamps30ge7": 4
      },
@@ -50310,11 +50343,11 @@
       "missing": 2430,
       "fullThisWeek": 9971,
       "fullBothWeeks": 9945,
-      "regularsThisWeek": 1222,
-      "regularsLastWeek": 1482,
-      "stillRegular": 792,
+      "regularsThisWeek": 1226,
+      "regularsLastWeek": 1483,
+      "stillRegular": 794,
       "stillSeen": 1286,
-      "pctRegularsOfFull": 12.26
+      "pctRegularsOfFull": 12.3
      },
      "storyStuck": 270,
      "askNoModel": 364,
@@ -50322,17 +50355,17 @@
       "docs": 9770,
       "opened": 2722,
       "pctOpened": 21.92,
-      "op": 34418,
-      "dn": 13905,
-      "dOp": 13385,
-      "dDn": 5246
+      "op": 34424,
+      "dn": 13909,
+      "dOp": 13391,
+      "dDn": 5250
      },
      "puja": {
-      "docs": 9504,
-      "touched": 3262,
-      "pctTouched": 26.26,
-      "sn": 74048,
-      "dSn": 12555
+      "docs": 9506,
+      "touched": 3271,
+      "pctTouched": 26.34,
+      "sn": 74071,
+      "dSn": 12578
      }
     }
    },
@@ -50348,7 +50381,7 @@
     "puja.* = the puja hubs (vratham/{iid} and vratham/{iid}__{puja}) over n: touched = a hub write at/after activation; dSn = hub opens since the freeze. నిత్య starts and finishes are ni.*.",
     "flags.homeNew reads 100 but the arms were frozen at pct 50 — a mismatch to fix (counted under activation.interruptions).",
     "a smoke slice ran before activation: from 2026-10-28T05:59:36.911Z, flags.homeNew up to 10; treatment buckets below it were exposed longer than the rest of the arm.",
-    "exposure was interrupted: the flag differed from pct on 176 run(s) after activation (first at 2026-11-02T12:44:17.812Z).",
+    "exposure was interrupted: the flag differed from pct on 177 run(s) after activation (first at 2026-11-02T12:44:17.812Z).",
     "EXPERIMENT_EXCLUDE_IIDS was not set at the freeze — the founders' phones are inside the arms."
    ]
   }
